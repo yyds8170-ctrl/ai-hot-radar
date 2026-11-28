@@ -5,15 +5,24 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:56:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:15:33 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
     <item>
-      <title>Claude Code sabotage: preliminary benchmarking</title>
+      <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
       <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
       <guid isPermaLink="false">hn-50676390</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>克劳德代码破坏：初步基准测试</description>
       <category>ai-tool</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Silently degrading the model&apos;s capabilities is sabotage</title>
+      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
+      <guid isPermaLink="false">hn-50678901</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>默默地降低模型的能力是破坏行为</description>
+      <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
@@ -26,11 +35,20 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Woman evicted after landlord&apos;s AI assistant told her she could delay rent</title>
-      <link>https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai</link>
-      <guid isPermaLink="false">hn-50673521</guid>
+      <title>Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run</title>
+      <link>https://github.com/RiccardoSottini/AffrescoUI</link>
+      <guid isPermaLink="false">hn-50677861</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>房东的人工智能助理告诉她可以推迟租金后，一名女子被驱逐</description>
+      <description>为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Character.ai Bankruptcy Auctions 21M Users&apos; Private Conversations</title>
+      <link>https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</link>
+      <guid isPermaLink="false">hn-50681538</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Character.ai 破产拍卖 2100 万用户私人对话</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -242,6 +260,15 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>headroomlabs-ai/headroom</title>
+      <link>https://github.com/headroomlabs-ai/headroom</link>
+      <guid isPermaLink="false">gh-headroomlabs-ai/headroom</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <guid isPermaLink="false">gh-unslothai/unsloth</guid>
@@ -287,21 +314,21 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>SulphurAI/Sulphur-3</title>
-      <link>https://huggingface.co/SulphurAI/Sulphur-3</link>
-      <guid isPermaLink="false">hf-SulphurAI/Sulphur-3</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 759,937</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>prism-ml/Ternary-Bonsai-2.5-27B-GGUF</title>
       <link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link>
       <guid isPermaLink="false">hf-prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
       <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>SulphurAI/Sulphur-3</title>
+      <link>https://huggingface.co/SulphurAI/Sulphur-3</link>
+      <guid isPermaLink="false">hf-SulphurAI/Sulphur-3</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>HF 热门模型 · 下载 759,937</description>
+      <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -341,15 +368,6 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>nvidia/Nemotron-Labs-Image-30B-A3B</title>
-      <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
-      <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Image-30B-A3B</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</title>
       <link>https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</link>
       <guid isPermaLink="false">hf-ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF</guid>
@@ -359,21 +377,12 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>strata-engine/Inkling-2-Mini-Strata</title>
-      <link>https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</link>
-      <guid isPermaLink="false">hf-strata-engine/Inkling-2-Mini-Strata</guid>
+      <title>nvidia/Nemotron-Labs-Image-30B-A3B</title>
+      <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
+      <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Image-30B-A3B</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>sand-ai/MAGI-2-preview</title>
-      <link>https://huggingface.co/sand-ai/MAGI-2-preview</link>
-      <guid isPermaLink="false">hf-sand-ai/MAGI-2-preview</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图片文本转视频</description>
-      <category>ai-video</category>
+      <description>文本到图像</description>
+      <category>ai-image</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -404,12 +413,30 @@
       <author>Hugging Face</author>
     </item>
     <item>
+      <title>strata-engine/Inkling-2-Mini-Strata</title>
+      <link>https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</link>
+      <guid isPermaLink="false">hf-strata-engine/Inkling-2-Mini-Strata</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-video</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
       <title>Qwen/Qwen3.8-27B</title>
       <link>https://huggingface.co/Qwen/Qwen3.8-27B</link>
       <guid isPermaLink="false">hf-Qwen/Qwen3.8-27B</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
       <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ai-sage/GigaChat4-708B-A41B</title>
+      <link>https://huggingface.co/ai-sage/GigaChat4-708B-A41B</link>
+      <guid isPermaLink="false">hf-ai-sage/GigaChat4-708B-A41B</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-tool</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -427,33 +454,6 @@
       <guid isPermaLink="false">hf-inclusionAI/Ling-3.2-air</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>HF 热门模型 · 下载 2,797</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Lakonik/pi-H3</title>
-      <link>https://huggingface.co/Lakonik/pi-H3</link>
-      <guid isPermaLink="false">hf-Lakonik/pi-H3</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图片文本转视频</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ai-sage/GigaChat4-708B-A41B</title>
-      <link>https://huggingface.co/ai-sage/GigaChat4-708B-A41B</link>
-      <guid isPermaLink="false">hf-ai-sage/GigaChat4-708B-A41B</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-tool</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>facebook/sam-3d-body-dinov3</title>
-      <link>https://huggingface.co/facebook/sam-3d-body-dinov3</link>
-      <guid isPermaLink="false">hf-facebook/sam-3d-body-dinov3</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 22,313</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
