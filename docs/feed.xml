@@ -5,8 +5,26 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:55:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:38:17 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;</title>
+      <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+      <guid isPermaLink="false">hn-50692564</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>麻省理工学院密码学研讨会有一个关于“理解人择结果”的小组</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>TrojanMaxxing: One-shotting VLM backdoors with weight-space programming</title>
+      <link>https://arxiv.org/abs/2611.27425</link>
+      <guid isPermaLink="false">hn-50689903</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>TrojanMaxxing：具有权重空间编程的一次性 VLM 后门</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
       <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
@@ -17,29 +35,38 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
-      <link>https://pequalnp.com/pnp</link>
-      <guid isPermaLink="false">hn-50687817</guid>
+      <title>Have You Tried Using Your Agent?</title>
+      <link>https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/</link>
+      <guid isPermaLink="false">hn-50690417</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>众包人工智能代理来解决 P 等于 NP</description>
-      <category>ai-tool</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Google account banned due to Gemini usage</title>
-      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
-      <guid isPermaLink="false">hn-50687973</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>谷歌帐户因 Gemini 使用而被禁止</description>
+      <description>您尝试过使用您的代理吗？</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Evidence Claude silently degrades output, instructed to hide it from the user</title>
-      <link>https://twitter.com/nixonist/status/2126542374914650114</link>
-      <guid isPermaLink="false">hn-50685907</guid>
+      <title>Leaked Gemini API Key Could Lead to Entire Google Account Suspension</title>
+      <link>https://twitter.com/edandersen/status/2127012038471987306</link>
+      <guid isPermaLink="false">hn-50691211</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>证据 Claude 默默地降低输出，并指示向用户隐藏它</description>
+      <description>Gemini API 密钥泄露可能导致整个 Google 帐户被暂停</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Perplexity and Cloudflare decision models carry China bias</title>
+      <link>https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias</link>
+      <guid isPermaLink="false">hn-50688934</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Perplexity 和 Cloudflare 决策模型存在中国偏见</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>AI judges men more harshly: Gender bias in artificial intelligence</title>
+      <link>https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias</link>
+      <guid isPermaLink="false">hn-50686815</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>人工智能对男性的评判更加严厉：人工智能中的性别偏见</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -122,6 +149,15 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>使用 Garry Tan 的精确 Claude Code 设置：23 个固执己见的工具，可充当 CEO、设计师、工程经理、发布经理、文档工程师和 QA</description>
       <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>excalidraw/excalidraw</title>
+      <link>https://github.com/excalidraw/excalidraw</link>
+      <guid isPermaLink="false">gh-excalidraw/excalidraw</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>用于绘制手绘图的虚拟白板</description>
+      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -296,21 +332,21 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>unsloth/Inkling-2-Mini-GGUF</title>
-      <link>https://huggingface.co/unsloth/Inkling-2-Mini-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Inkling-2-Mini-GGUF</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>prism-ml/Ternary-Bonsai-2.5-27B-GGUF</title>
       <link>https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF</link>
       <guid isPermaLink="false">hf-prism-ml/Ternary-Bonsai-2.5-27B-GGUF</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
       <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>unsloth/Inkling-2-Mini-GGUF</title>
+      <link>https://huggingface.co/unsloth/Inkling-2-Mini-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Inkling-2-Mini-GGUF</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-video</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -323,39 +359,12 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/Inkling-2-Mini-Uncensored-GGUF</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>Lightricks/LTX-2.5</title>
       <link>https://huggingface.co/Lightricks/LTX-2.5</link>
       <guid isPermaLink="false">hf-Lightricks/LTX-2.5</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>图像到视频</description>
       <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>inworld/voice-isolator</title>
-      <link>https://huggingface.co/inworld/voice-isolator</link>
-      <guid isPermaLink="false">hf-inworld/voice-isolator</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>音频到音频</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>llamaindex/OCRia-nano-1</title>
-      <link>https://huggingface.co/llamaindex/OCRia-nano-1</link>
-      <guid isPermaLink="false">hf-llamaindex/OCRia-nano-1</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像到文本</description>
-      <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -368,12 +377,21 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>nvidia/Nemotron-Labs-Image-30B-A3B</title>
-      <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
-      <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Image-30B-A3B</guid>
+      <title>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</title>
+      <link>https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF</link>
+      <guid isPermaLink="false">hf-AtomicChat/Inkling-2-Mini-Uncensored-GGUF</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本到图像</description>
-      <category>ai-image</category>
+      <description>图像-文本-文本</description>
+      <category>ai-video</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>llamaindex/OCRia-nano-1</title>
+      <link>https://huggingface.co/llamaindex/OCRia-nano-1</link>
+      <guid isPermaLink="false">hf-llamaindex/OCRia-nano-1</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>图像到文本</description>
+      <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -383,6 +401,24 @@
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>图像到图像</description>
       <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>inworld/voice-isolator</title>
+      <link>https://huggingface.co/inworld/voice-isolator</link>
+      <guid isPermaLink="false">hf-inworld/voice-isolator</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>音频到音频</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>nvidia/Nemotron-Labs-Image-30B-A3B</title>
+      <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
+      <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Image-30B-A3B</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>文本到图像</description>
+      <category>ai-image</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -404,24 +440,6 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>strata-engine/Inkling-2-Mini-Strata</title>
-      <link>https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</link>
-      <guid isPermaLink="false">hf-strata-engine/Inkling-2-Mini-Strata</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ai-sage/GigaChat4-708B-A41B</title>
-      <link>https://huggingface.co/ai-sage/GigaChat4-708B-A41B</link>
-      <guid isPermaLink="false">hf-ai-sage/GigaChat4-708B-A41B</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-tool</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>orcarouter/Inkling-2-Mini-abliterated-GGUF</title>
       <link>https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF</link>
       <guid isPermaLink="false">hf-orcarouter/Inkling-2-Mini-abliterated-GGUF</guid>
@@ -431,29 +449,11 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>Qwen/Qwen3.8-27B</title>
-      <link>https://huggingface.co/Qwen/Qwen3.8-27B</link>
-      <guid isPermaLink="false">hf-Qwen/Qwen3.8-27B</guid>
+      <title>strata-engine/Inkling-2-Mini-Strata</title>
+      <link>https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</link>
+      <guid isPermaLink="false">hf-strata-engine/Inkling-2-Mini-Strata</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>inclusionAI/Ling-3.2-air</title>
-      <link>https://huggingface.co/inclusionAI/Ling-3.2-air</link>
-      <guid isPermaLink="false">hf-inclusionAI/Ling-3.2-air</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 3,077</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>sand-ai/MAGI-2-preview</title>
-      <link>https://huggingface.co/sand-ai/MAGI-2-preview</link>
-      <guid isPermaLink="false">hf-sand-ai/MAGI-2-preview</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图片文本转视频</description>
       <category>ai-video</category>
       <author>Hugging Face</author>
     </item>
