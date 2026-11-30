@@ -5,8 +5,26 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:48:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:07:05 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid isPermaLink="false">hn-50699217</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>我构建了一个 LLM，其中 Gemini 4 将初始权重编写为代码（97% 的字节）</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>People report Claude sabotages any ML-related projects/tasks</title>
+      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
+      <guid isPermaLink="false">hn-50698797</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>人们报告 Claude 破坏任何与 ML 相关的项目/任务</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Looped Models are Fast Multi-Token Predictors</title>
       <link>https://arxiv.org/abs/2611.33896</link>
@@ -14,6 +32,24 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>循环模型是快速的多标记预测器</description>
       <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Anthropic is pausing the release of advanced AI models to improve safety</title>
+      <link>https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</link>
+      <guid isPermaLink="false">hn-50702803</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Anthropic 暂停发布先进的人工智能模型以提高安全性</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Google CEO promises to review Gemini-related Google account bans</title>
+      <link>https://twitter.com/sundarpichai/status/2127253022636130380</link>
+      <guid isPermaLink="false">hn-50695970</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>谷歌首席执行官承诺审查与双子座相关的谷歌帐户禁令</description>
+      <category>ai-model</category>
       <author>Hacker News</author>
     </item>
     <item>
@@ -44,6 +80,15 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>avelino/awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <guid isPermaLink="false">gh-avelino/awesome-go</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>精选的精彩 Go 框架、库和软件列表</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>langgenius/dify</title>
       <link>https://github.com/langgenius/dify</link>
       <guid isPermaLink="false">gh-langgenius/dify</guid>
@@ -71,12 +116,30 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>ripienaar/free-for-dev</title>
+      <link>https://github.com/ripienaar/free-for-dev</link>
+      <guid isPermaLink="false">gh-ripienaar/free-for-dev</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>具有 devops 和 infradev 感兴趣的免费级别的 SaaS、PaaS 和 IaaS 产品列表</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>garrytan/gstack</title>
       <link>https://github.com/garrytan/gstack</link>
       <guid isPermaLink="false">gh-garrytan/gstack</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>使用 Garry Tan 的精确 Claude Code 设置：23 个固执己见的工具，可充当 CEO、设计师、工程经理、发布经理、文档工程师和 QA</description>
       <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>excalidraw/excalidraw</title>
+      <link>https://github.com/excalidraw/excalidraw</link>
+      <guid isPermaLink="false">gh-excalidraw/excalidraw</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>用于绘制手绘图的虚拟白板</description>
+      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -94,6 +157,15 @@
       <guid isPermaLink="false">gh-thedotmack/claude-mem</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>每个座席跨会话的持久上下文 – 捕获座席在会话期间所做的所有操作，使用 AI 对其进行压缩，并将相关上下文注入到未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>pbakaus/impeccable</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid isPermaLink="false">gh-pbakaus/impeccable</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -116,11 +188,38 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>D4Vinci/Scrapling</title>
+      <link>https://github.com/D4Vinci/Scrapling</link>
+      <guid isPermaLink="false">gh-D4Vinci/Scrapling</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🕷️ 最好的网页抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ 并按照此处获取日常提示和技巧：https://x.com/Scrapling_dev</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>punkpeye/awesome-mcp-servers</title>
+      <link>https://github.com/punkpeye/awesome-mcp-servers</link>
+      <guid isPermaLink="false">gh-punkpeye/awesome-mcp-servers</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>MCP 服务器的集合。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="false">gh-heygen-com/hyperframes</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>modelcontextprotocol/servers</title>
+      <link>https://github.com/modelcontextprotocol/servers</link>
+      <guid isPermaLink="false">gh-modelcontextprotocol/servers</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>模型上下文协议参考服务器</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -143,6 +242,24 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>career-ops-hq/career-ops</title>
+      <link>https://github.com/career-ops-hq/career-ops</link>
+      <guid isPermaLink="false">gh-career-ops-hq/career-ops</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>开源人工智能求职代理和求职者：扫描求职板，在申请前根据您的简历对每份工作打分 1-5 分，定制适合 ATS 的简历和求职信，进行面试准备和工作申请跟踪器。它可以帮助您填写每份申请表；您按“提交”。在 AI 编码 CLI（Claude Code、Codex、OpenCode 等）中本地运行。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>opendatalab/MinerU</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">gh-opendatalab/MinerU</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>ruvnet/ruflo</title>
       <link>https://github.com/ruvnet/ruflo</link>
       <guid isPermaLink="false">gh-ruvnet/ruflo</guid>
@@ -161,12 +278,39 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>hugohe3/ppt-master</title>
+      <link>https://github.com/hugohe3/ppt-master</link>
+      <guid isPermaLink="false">gh-hugohe3/ppt-master</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>AI 将文档或主题转化为真实的原生 PowerPoint 演示文稿 - 具有原生形状、过渡和动画、按需提供数据支持的图表和表格、演讲者笔记的音频旁白以及对您自己的 .pptx 模板的支持。 ·何雨果</description>
+      <category>ai-video</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>headroomlabs-ai/headroom</title>
+      <link>https://github.com/headroomlabs-ai/headroom</link>
+      <guid isPermaLink="false">gh-headroomlabs-ai/headroom</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <guid isPermaLink="false">gh-unslothai/unsloth</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen3.8、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。</description>
       <category>ai-image</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>upstash/context7</title>
+      <link>https://github.com/upstash/context7</link>
+      <guid isPermaLink="false">gh-upstash/context7</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Context7 Platform——人工智能代理的最新文档</description>
+      <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -188,12 +332,30 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>zylon-ai/private-gpt</title>
+      <link>https://github.com/zylon-ai/private-gpt</link>
+      <guid isPermaLink="false">gh-zylon-ai/private-gpt</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>本地模型上的私有 AI 应用程序的完整 API 层：RAG、技能、工具、MCP、文本到 SQL 等。可与任何兼容 OpenAI 的推理服务器配合使用。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>alibaba/open-code-review</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">gh-alibaba/open-code-review</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。</description>
       <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>aaif-goose/goose</title>
+      <link>https://github.com/aaif-goose/goose</link>
+      <guid isPermaLink="false">gh-aaif-goose/goose</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>开源、可扩展的 AI 代理，超越代码建议 - 使用任何 LLM 安装、执行、编辑和测试</description>
+      <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -228,7 +390,16 @@
       <link>https://huggingface.co/SulphurAI/Sulphur-3</link>
       <guid isPermaLink="false">hf-SulphurAI/Sulphur-3</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 888,085</description>
+      <description>HF 热门模型 · 下载 966,925</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>kandinskylab/Kandinsky-ImageSR-2.0</title>
+      <link>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</link>
+      <guid isPermaLink="false">hf-kandinskylab/Kandinsky-ImageSR-2.0</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>图像到图像</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
@@ -239,15 +410,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>图像到视频</description>
       <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>kandinskylab/Kandinsky-ImageSR-2.0</title>
-      <link>https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0</link>
-      <guid isPermaLink="false">hf-kandinskylab/Kandinsky-ImageSR-2.0</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -269,15 +431,6 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/Inkling-2-Mini-Uncensored-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>nvidia/Nemotron-Labs-Image-30B-A3B</title>
       <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
       <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Image-30B-A3B</guid>
@@ -287,12 +440,12 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>inworld/voice-isolator</title>
-      <link>https://huggingface.co/inworld/voice-isolator</link>
-      <guid isPermaLink="false">hf-inworld/voice-isolator</guid>
+      <title>AtomicChat/Inkling-2-Mini-Uncensored-GGUF</title>
+      <link>https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF</link>
+      <guid isPermaLink="false">hf-AtomicChat/Inkling-2-Mini-Uncensored-GGUF</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>音频到音频</description>
-      <category>ai-other</category>
+      <description>图像-文本-文本</description>
+      <category>ai-video</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -301,159 +454,6 @@
       <guid isPermaLink="false">hf-baidu/ERNIE-5.5-Flash-Preview</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>apple/DepthPro2</title>
-      <link>https://huggingface.co/apple/DepthPro2</link>
-      <guid isPermaLink="false">hf-apple/DepthPro2</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>深度估计</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>orcarouter/Inkling-2-Mini-abliterated-GGUF</title>
-      <link>https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF</link>
-      <guid isPermaLink="false">hf-orcarouter/Inkling-2-Mini-abliterated-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>inclusionAI/Ling-3.2-air</title>
-      <link>https://huggingface.co/inclusionAI/Ling-3.2-air</link>
-      <guid isPermaLink="false">hf-inclusionAI/Ling-3.2-air</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 3,077</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>strata-engine/Inkling-2-Mini-Strata</title>
-      <link>https://huggingface.co/strata-engine/Inkling-2-Mini-Strata</link>
-      <guid isPermaLink="false">hf-strata-engine/Inkling-2-Mini-Strata</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Qwen/Qwen3.8-27B</title>
-      <link>https://huggingface.co/Qwen/Qwen3.8-27B</link>
-      <guid isPermaLink="false">hf-Qwen/Qwen3.8-27B</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>sand-ai/MAGI-2-preview</title>
-      <link>https://huggingface.co/sand-ai/MAGI-2-preview</link>
-      <guid isPermaLink="false">hf-sand-ai/MAGI-2-preview</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图片文本转视频</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>inclusionAI/Ming-Image-0.2-Design</title>
-      <link>https://huggingface.co/inclusionAI/Ming-Image-0.2-Design</link>
-      <guid isPermaLink="false">hf-inclusionAI/Ming-Image-0.2-Design</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本转图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>nari-labs/Qwen3.8-27B-NariQ-GGUF</title>
-      <link>https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF</link>
-      <guid isPermaLink="false">hf-nari-labs/Qwen3.8-27B-NariQ-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>higurashi-ai/Haru-4B</title>
-      <link>https://huggingface.co/higurashi-ai/Haru-4B</link>
-      <guid isPermaLink="false">hf-higurashi-ai/Haru-4B</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>音频到音频</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>facebook/sam-3d-body-dinov3</title>
-      <link>https://huggingface.co/facebook/sam-3d-body-dinov3</link>
-      <guid isPermaLink="false">hf-facebook/sam-3d-body-dinov3</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 22,652</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>black-forest-labs/flux-3-image-klein-comfy</title>
-      <link>https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy</link>
-      <guid isPermaLink="false">hf-black-forest-labs/flux-3-image-klein-comfy</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>facebook/sam3</title>
-      <link>https://huggingface.co/facebook/sam3</link>
-      <guid isPermaLink="false">hf-facebook/sam3</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>掩模生成</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>KRAFTON/Raon-1-mini</title>
-      <link>https://huggingface.co/KRAFTON/Raon-1-mini</link>
-      <guid isPermaLink="false">hf-KRAFTON/Raon-1-mini</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF</title>
-      <link>https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF</link>
-      <guid isPermaLink="false">hf-DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</title>
-      <link>https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</link>
-      <guid isPermaLink="false">hf-chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Aleph-Alpha/Kolibri-1.1</title>
-      <link>https://huggingface.co/Aleph-Alpha/Kolibri-1.1</link>
-      <guid isPermaLink="false">hf-Aleph-Alpha/Kolibri-1.1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ai-sage/GigaAM-v4</title>
-      <link>https://huggingface.co/ai-sage/GigaAM-v4</link>
-      <guid isPermaLink="false">hf-ai-sage/GigaAM-v4</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <description>自动语音识别</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
