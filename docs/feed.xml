@@ -5,7 +5,7 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:30:54 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
     <item>
       <title>GPT‑Live‑1.2 with full-duplex video</title>
@@ -44,6 +44,15 @@
       <author>Hacker News</author>
     </item>
     <item>
+      <title>Ask HN: What is the point of LICENCE in the AI age?</title>
+      <link>https://news.ycombinator.com/item?id=50954030</link>
+      <guid isPermaLink="false">hn-50954030</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>问 HN：人工智能时代 LICENSE 的意义是什么？</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
       <title>Using Apple&apos;s foundation models in Wolfram Language sessions</title>
       <link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link>
       <guid isPermaLink="false">hn-50951473</guid>
@@ -53,11 +62,29 @@
       <author>Hacker News</author>
     </item>
     <item>
+      <title>Major US retailers pull AI chatbot toys after troubling consumer tests</title>
+      <link>https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</link>
+      <guid isPermaLink="false">hn-50955160</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
       <title>Open-source ~30 MB Go alternative to OpenAI Skydive</title>
       <link>https://github.com/web-casa/divemakeup</link>
       <guid isPermaLink="false">hn-50947359</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>OpenAI Skydive 的开源约 30 MB Go 替代品</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>I resigned from Google today. I ran the AI interpretability team for 3 years</title>
+      <link>https://twitter.com/NeelNanda5/status/2134011578966216936</link>
+      <guid isPermaLink="false">hn-50956920</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -71,20 +98,20 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>When the U.S. Military Implemented AI, Civilian Deaths Rose</title>
-      <link>https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/</link>
-      <guid isPermaLink="false">hn-50949205</guid>
+      <title>&quot;Using AI is mandatory. Refusing has consequences&quot;. Paradox employees speak out</title>
+      <link>https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/</link>
+      <guid isPermaLink="false">hn-50949692</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>当美国军方实施人工智能时，平民死亡人数上升</description>
+      <description>“使用人工智能是强制性的。拒绝会产生后果”。 Paradox 员工发声</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
-      <title>What Should Students of Machine Learning Still Learn?</title>
-      <link>https://arxiv.org/abs/2612.28743</link>
-      <guid isPermaLink="false">hn-50948271</guid>
+      <title>Gemini Helium</title>
+      <link>https://docs.cloud.google.com/gemini/platform/models/gemini/helium</link>
+      <guid isPermaLink="false">hn-50953462</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>机器学习的学生还应该学什么？</description>
+      <description>双子座氦气</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -233,20 +260,20 @@
       <author>GitHub</author>
     </item>
     <item>
-      <title>google-gemini/gemini-cli</title>
-      <link>https://github.com/google-gemini/gemini-cli</link>
-      <guid isPermaLink="false">gh-google-gemini/gemini-cli</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>一款开源 AI 代理，可将 Gemini 的强大功能直接带入您的终端。</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="false">gh-heygen-com/hyperframes</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>google-gemini/gemini-cli</title>
+      <link>https://github.com/google-gemini/gemini-cli</link>
+      <guid isPermaLink="false">gh-google-gemini/gemini-cli</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>一款开源 AI 代理，可将 Gemini 的强大功能直接带入您的终端。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -265,6 +292,15 @@
       <guid isPermaLink="false">gh-modelcontextprotocol/servers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>模型上下文协议参考服务器</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>OpenMontageInc/OpenMontage</title>
+      <link>https://github.com/OpenMontageInc/OpenMontage</link>
+      <guid isPermaLink="false">gh-OpenMontageInc/OpenMontage</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>世界上第一个开源的代理视频制作系统。 12 条生产管道、100 多种工具、700 多种代理技能和生产知识文件。将您的人工智能编码助手变成一个完整的视频制作工作室。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -413,47 +449,11 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>Qwen/Qwen4-35B-A3B</title>
-      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
-      <guid isPermaLink="false">hf-Qwen/Qwen4-35B-A3B</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
       <link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link>
       <guid isPermaLink="false">hf-mistralai/NemoChonk-Nano-95B-A7B-Preview</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ACE-Music/ACE-Music-V1-Flash</title>
-      <link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link>
-      <guid isPermaLink="false">hf-ACE-Music/ACE-Music-V1-Flash</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本转音频</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
