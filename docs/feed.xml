@@ -5,8 +5,35 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:53:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:17:41 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>GPT‑Live‑1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2/</link>
+      <guid isPermaLink="false">hn-50953208</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>带全双工视频的 GPT‑Live‑1.2</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="false">hn-50953587</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>双子座氦气</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Anthropic&apos;s Rattle Language</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">hn-50953345</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>人类的拨浪鼓语言</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Lies, Damned Lies, and AI Benchmarks</title>
       <link>https://hamel.dev/blog/posts/benchmarks/</link>
@@ -14,6 +41,15 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>谎言、该死的谎言和人工智能基准</description>
       <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Using Apple&apos;s foundation models in Wolfram Language sessions</title>
+      <link>https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</link>
+      <guid isPermaLink="false">hn-50951473</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>在 Wolfram 语言会话中使用 Apple 的基础模型</description>
+      <category>ai-model</category>
       <author>Hacker News</author>
     </item>
     <item>
@@ -32,6 +68,15 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>Relic-Y2K 是一个新模型，其知识截止日期为 1999 年 12 月 31 日</description>
       <category>ai-model</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>When the U.S. Military Implemented AI, Civilian Deaths Rose</title>
+      <link>https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/</link>
+      <guid isPermaLink="false">hn-50949205</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>当美国军方实施人工智能时，平民死亡人数上升</description>
+      <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
@@ -113,6 +158,15 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>100 多个 AI 代理、代理技能和 RAG 应用程序 - 免费且开源。</description>
       <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>ripienaar/free-for-dev</title>
+      <link>https://github.com/ripienaar/free-for-dev</link>
+      <guid isPermaLink="false">gh-ripienaar/free-for-dev</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>具有 devops 和 infradev 感兴趣的免费级别的 SaaS、PaaS 和 IaaS 产品列表</description>
+      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -305,6 +359,15 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>sansan0/TrendRadar</title>
+      <link>https://github.com/sansan0/TrendRadar</link>
+      <guid isPermaLink="false">gh-sansan0/TrendRadar</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>⭐AI-driven public opinion &amp; trend monitor with multi-platform aggregation, RSS, web search, MCP &amp; smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。</description>
+      <category>ai-model</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>ChromeDevTools/chrome-devtools-mcp</title>
       <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
       <guid isPermaLink="false">gh-ChromeDevTools/chrome-devtools-mcp</guid>
@@ -363,7 +426,7 @@
       <link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link>
       <guid isPermaLink="false">hf-mistralai/NemoChonk-Nano-95B-A7B-Preview</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 6,081</description>
+      <description>图像-文本-文本</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
@@ -377,15 +440,6 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
       <link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link>
       <guid isPermaLink="false">hf-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid>
@@ -395,63 +449,9 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
-      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ukisai/Swift-Qwen4-35B-A3B</title>
-      <link>https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B</link>
-      <guid isPermaLink="false">hf-ukisai/Swift-Qwen4-35B-A3B</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
-      <guid isPermaLink="false">hf-mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>HF 热门模型 · 下载 1,840</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-      <link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy</link>
-      <guid isPermaLink="false">hf-ideogram-ai/Ideogram-4.6-dev-Comfy</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>thinkingmachines/Inkling-2-Mini-Base</title>
-      <link>https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base</link>
-      <guid isPermaLink="false">hf-thinkingmachines/Inkling-2-Mini-Base</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ideogram-ai/Ideogram-4.6-dev</title>
-      <link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev</link>
-      <guid isPermaLink="false">hf-ideogram-ai/Ideogram-4.6-dev</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>LoyalAI/loyal-6gb</title>
-      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
-      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
+      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
+      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
       <category>ai-model</category>
