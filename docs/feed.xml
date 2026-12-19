@@ -5,8 +5,17 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:26:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:49:06 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">hn-50966598</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>MIT + NO CLAUDE 许可证 (MITNC-1.0)</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
       <link>https://twitter.com/mark_k/status/2134189805395120497</link>
@@ -17,20 +26,11 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Former employees say OpenAI and Anthropic prioritized winning over safety</title>
-      <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
-      <guid isPermaLink="false">hn-50964854</guid>
+      <title>Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks</title>
+      <link>https://www.manifold.security/blog/chicane-open-source-web-decoy</link>
+      <guid isPermaLink="false">hn-50967788</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Ask HN: How can one help improve open models?</title>
-      <link>https://news.ycombinator.com/item?id=50960937</link>
-      <guid isPermaLink="false">hn-50960937</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>问 HN：如何帮助改进开放模型？</description>
+      <description>Manifold 开源 Chicane 帮助防御人工智能攻击</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -44,6 +44,33 @@
       <author>Hacker News</author>
     </item>
     <item>
+      <title>Google releases an open-source tool that reduces coding agent token usage</title>
+      <link>https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</link>
+      <guid isPermaLink="false">hn-50967147</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>谷歌发布了一款开源工具，可减少编码代理令牌的使用</description>
+      <category>ai-tool</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Ask HN: How can one help improve open models?</title>
+      <link>https://news.ycombinator.com/item?id=50960937</link>
+      <guid isPermaLink="false">hn-50960937</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>问 HN：如何帮助改进开放模型？</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Former employees say OpenAI and Anthropic prioritized winning over safety</title>
+      <link>https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety</link>
+      <guid isPermaLink="false">hn-50964854</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
       <title>Claude Conjectures copies unpublished results, and presents them as its own</title>
       <link>https://twitter.com/Jwestrob/status/2133940936669581496</link>
       <guid isPermaLink="false">hn-50964415</guid>
@@ -51,6 +78,24 @@
       <description>克劳德猜想复制了未发表的结果，并将其作为自己的结果呈现</description>
       <category>ai-other</category>
       <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Show HN: ML News – Hacker News for machine learning related content</title>
+      <link>https://mlnews.fyi/</link>
+      <guid isPermaLink="false">hn-50962553</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Show HN：ML News – 机器学习相关内容的黑客新闻</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>public-apis/public-apis</title>
+      <link>https://github.com/public-apis/public-apis</link>
+      <guid isPermaLink="false">gh-public-apis/public-apis</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>免费 API 集合列表</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
     </item>
     <item>
       <title>NousResearch/hermes-agent</title>
@@ -148,6 +193,15 @@
       <guid isPermaLink="false">gh-earendil-works/pi</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>addyosmani/agent-skills</title>
+      <link>https://github.com/addyosmani/agent-skills</link>
+      <guid isPermaLink="false">gh-addyosmani/agent-skills</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI 编码代理的生产级工程技能。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -359,18 +413,18 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
-      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
+      <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
+      <guid isPermaLink="false">hf-mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
-      <guid isPermaLink="false">hf-mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
+      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
+      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
       <category>ai-model</category>
@@ -395,66 +449,12 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>LoyalAI/loyal-6gb</title>
-      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
-      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>apple/FLiTo</title>
       <link>https://huggingface.co/apple/FLiTo</link>
       <guid isPermaLink="false">hf-apple/FLiTo</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像转 3D</description>
       <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Lightricks/LTX-2.5</title>
-      <link>https://huggingface.co/Lightricks/LTX-2.5</link>
-      <guid isPermaLink="false">hf-Lightricks/LTX-2.5</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到视频</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>unsloth/DeepSeek-V4.1-Flash-1214-GGUF</title>
-      <link>https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/DeepSeek-V4.1-Flash-1214-GGUF</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-      <link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy</link>
-      <guid isPermaLink="false">hf-ideogram-ai/Ideogram-4.6-dev-Comfy</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</title>
-      <link>https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</link>
-      <guid isPermaLink="false">hf-banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored</title>
-      <link>https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored</link>
-      <guid isPermaLink="false">hf-OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
   </channel>
