@@ -5,15 +5,24 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:30:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:42:35 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
     <item>
-      <title>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
-      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
-      <guid isPermaLink="false">hn-50972876</guid>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid isPermaLink="false">hn-50976255</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒</description>
-      <category>ai-model</category>
+      <description>阻止来自您网站的人为流量</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Can Archives Remain Open in the Age of AI?</title>
+      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
+      <guid isPermaLink="false">hn-50974465</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>人工智能时代档案还能保持开放吗？</description>
+      <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
@@ -22,6 +31,15 @@
       <guid isPermaLink="false">hn-50972693</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>Claudnt：拒绝所有请求的聊天机器人</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Future of AI</title>
+      <link>https://news.ycombinator.com/item?id=50977135</link>
+      <guid isPermaLink="false">hn-50977135</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>人工智能的未来</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -41,6 +59,15 @@
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。</description>
       <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>avelino/awesome-go</title>
+      <link>https://github.com/avelino/awesome-go</link>
+      <guid isPermaLink="false">gh-avelino/awesome-go</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>精选的精彩 Go 框架、库和软件列表</description>
+      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -94,6 +121,15 @@
       <guid isPermaLink="false">gh-ripienaar/free-for-dev</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>具有 devops 和 infradev 感兴趣的免费级别的 SaaS、PaaS 和 IaaS 产品列表</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>excalidraw/excalidraw</title>
+      <link>https://github.com/excalidraw/excalidraw</link>
+      <guid isPermaLink="false">gh-excalidraw/excalidraw</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>用于绘制手绘图的虚拟白板</description>
       <category>ai-other</category>
       <author>GitHub</author>
     </item>
@@ -314,29 +350,20 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>ACE-Music/ACE-Music-V1-Flash</title>
-      <link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link>
-      <guid isPermaLink="false">hf-ACE-Music/ACE-Music-V1-Flash</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本转音频</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
-      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
       <link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link>
       <guid isPermaLink="false">hf-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ACE-Music/ACE-Music-V1-Flash</title>
+      <link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="false">hf-ACE-Music/ACE-Music-V1-Flash</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本转音频</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
@@ -350,18 +377,18 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>LoyalAI/loyal-6gb</title>
-      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
-      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
+      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
+      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
+      <description>图像-文本-文本</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
+      <title>LoyalAI/loyal-6gb</title>
+      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
+      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
       <category>ai-model</category>
@@ -386,6 +413,15 @@
       <author>Hugging Face</author>
     </item>
     <item>
+      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
+      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
       <title>unsloth/DeepSeek-V4.1-Flash-1214-GGUF</title>
       <link>https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF</link>
       <guid isPermaLink="false">hf-unsloth/DeepSeek-V4.1-Flash-1214-GGUF</guid>
@@ -404,33 +440,6 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</title>
-      <link>https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</link>
-      <guid isPermaLink="false">hf-banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
-      <link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy</link>
-      <guid isPermaLink="false">hf-ideogram-ai/Ideogram-4.6-dev-Comfy</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>fishaudio/realtime1-mini-thinker</title>
-      <link>https://huggingface.co/fishaudio/realtime1-mini-thinker</link>
-      <guid isPermaLink="false">hf-fishaudio/realtime1-mini-thinker</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>音频文本转文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
       <link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link>
       <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Cascade-3-30B-A3B</guid>
@@ -440,20 +449,11 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF</guid>
+      <title>fishaudio/realtime1-mini-thinker</title>
+      <link>https://huggingface.co/fishaudio/realtime1-mini-thinker</link>
+      <guid isPermaLink="false">hf-fishaudio/realtime1-mini-thinker</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Sandflow/dust-research-v1-9b</title>
-      <link>https://huggingface.co/Sandflow/dust-research-v1-9b</link>
-      <guid isPermaLink="false">hf-Sandflow/dust-research-v1-9b</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
+      <description>音频文本转文本</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
