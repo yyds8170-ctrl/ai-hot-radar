@@ -1,17 +1,17 @@
 {
   "version": 2,
-  "lastCrawl": "2026-12-23T12:59:10.157Z",
+  "lastCrawl": "2026-12-23T22:29:37.911Z",
   "crawlStats": {
-    "hn": 22,
+    "hn": 28,
     "github": 50,
     "hf": 60,
-    "hfSpaces": 12,
+    "hfSpaces": 11,
     "cn": 18,
     "reddit": 0,
     "arxiv": 16,
-    "fresh": 178,
-    "translated": 23,
-    "total": 4336
+    "fresh": 183,
+    "translated": 18,
+    "total": 4355
   },
   "curated": [
     {
@@ -1118,38 +1118,106 @@
   ],
   "auto": [
     {
-      "id": "hn-51019938",
-      "name": "Tell HN: Claude Is Stopping My Everything",
+      "id": "hn-51026332",
+      "name": "Show HN: Tracking HN sentiment on AI labs and their models",
       "category": "ai-other",
       "tags": [
         "Hacker News"
       ],
-      "summary": "Tell HN: Claude Is Stopping My Everything",
-      "description": "HN 热度 592 分 · 211 条评论",
+      "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "description": "HN 热度 275 分 · 133 条评论",
       "usage": "",
-      "link": "https://news.ycombinator.com/item?id=51019938",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
-      "hotness": 5,
+      "hotness": 3,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "告诉 HN：克劳德正在停止我的一切"
+      "summary_zh": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪"
     },
     {
-      "id": "hn-51020354",
-      "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "id": "hn-51027707",
+      "name": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "category": "ai-other",
       "tags": [
         "Hacker News"
       ],
-      "summary": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "description": "HN 热度 183 分 · 105 条评论",
+      "summary": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "description": "HN 热度 205 分 · 85 条评论",
       "usage": "",
-      "link": "https://news.ycombinator.com/item?id=51020354",
+      "link": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News",
       "hotness": 2,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "问 HN：“人工智能安全与护栏”最终会导致我们走向反乌托邦吗？"
+      "summary_zh": "告诉 HN：OpenAI 也在削弱他们的模型，即使有了 Daybreak"
+    },
+    {
+      "id": "hn-51028083",
+      "name": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "category": "ai-tool",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "description": "HN 热度 72 分 · 38 条评论",
+      "usage": "",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "AI 代理沙箱的 Firecracker 与 GVisor"
+    },
+    {
+      "id": "hn-51022963",
+      "name": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "description": "HN 热度 285 分 · 81 条评论",
+      "usage": "",
+      "link": "https://github.com/erfanzar/inferrex",
+      "source": "Hacker News",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE"
+    },
+    {
+      "id": "hn-51025904",
+      "name": "Inference engineering for decision models",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Inference engineering for decision models",
+      "description": "HN 热度 88 分 · 9 条评论",
+      "usage": "",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "决策模型的推理工程"
+    },
+    {
+      "id": "hn-51028795",
+      "name": "Anthropic's \"shadow company\" of AI agents",
+      "category": "ai-tool",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Anthropic's \"shadow company\" of AI agents",
+      "description": "HN 热度 50 分 · 26 条评论",
+      "usage": "",
+      "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "Anthropic 的 AI 代理“影子公司”"
     },
     {
       "id": "hn-51021542",
@@ -1159,65 +1227,14 @@
         "Hacker News"
       ],
       "summary": "Ask HN: What is your experience with DeepSeek harness?",
-      "description": "HN 热度 35 分 · 22 条评论",
+      "description": "HN 热度 190 分 · 116 条评论",
       "usage": "",
       "link": "https://news.ycombinator.com/item?id=51021542",
       "source": "Hacker News",
-      "hotness": 1,
+      "hotness": 2,
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "询问 HN：您对 DeepSeek 安全带有何体验？"
-    },
-    {
-      "id": "hn-51016411",
-      "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "description": "HN 热度 618 分 · 67 条评论",
-      "usage": "",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士"
-    },
-    {
-      "id": "hn-51019239",
-      "name": "Targeted model compression leads to compute multipliers",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Targeted model compression leads to compute multipliers",
-      "description": "HN 热度 71 分 · 17 条评论",
-      "usage": "",
-      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
-      "source": "Hacker News",
-      "hotness": 1,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "有针对性的模型压缩可带来计算乘数"
-    },
-    {
-      "id": "hn-51008586",
-      "name": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "category": "ai-model",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "description": "HN 热度 1523 分 · 311 条评论",
-      "usage": "",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "source": "Hacker News",
-      "hotness": 5,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "米斯特拉尔发现：科学家手中的前沿人工智能"
     },
     {
       "id": "hn-51019266",
@@ -1227,7 +1244,7 @@
         "Hacker News"
       ],
       "summary": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "description": "HN 热度 156 分 · 124 条评论",
+      "description": "HN 热度 199 分 · 163 条评论",
       "usage": "",
       "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
       "source": "Hacker News",
@@ -1237,21 +1254,89 @@
       "summary_zh": "Anthropic 代理控制和监控系统的独立评估"
     },
     {
-      "id": "hn-51012335",
-      "name": "Anthropic's Crypto-Notes",
+      "id": "hn-51023360",
+      "name": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
       "category": "ai-other",
       "tags": [
         "Hacker News"
       ],
-      "summary": "Anthropic's Crypto-Notes",
-      "description": "HN 热度 208 分 · 84 条评论",
+      "summary": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "description": "HN 热度 48 分 · 6 条评论",
       "usage": "",
-      "link": "https://github.com/anthropics/crypto-notes",
+      "link": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
       "source": "Hacker News",
-      "hotness": 2,
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "Anthropic 从 Claude 的预训练数据中删除了对该公司的批评 [pdf]"
+    },
+    {
+      "id": "hn-51008586",
+      "name": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "category": "ai-model",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "HN 热度 1561 分 · 327 条评论",
+      "usage": "",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "hotness": 5,
       "date": "2026-12-22",
       "sourceType": "auto",
-      "summary_zh": "Anthropic 的加密笔记"
+      "summary_zh": "米斯特拉尔发现：科学家手中的前沿人工智能"
+    },
+    {
+      "id": "hn-51019239",
+      "name": "Targeted model compression leads to compute multipliers",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Targeted model compression leads to compute multipliers",
+      "description": "HN 热度 121 分 · 29 条评论",
+      "usage": "",
+      "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "有针对性的模型压缩可带来计算乘数"
+    },
+    {
+      "id": "hn-51022452",
+      "name": "Making sense of Anthropic's crypto dump",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Making sense of Anthropic's crypto dump",
+      "description": "HN 热度 107 分 · 25 条评论",
+      "usage": "",
+      "link": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "理解 Anthropic 的加密转储"
+    },
+    {
+      "id": "hn-51022760",
+      "name": "The great AI freakout is coming",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "The great AI freakout is coming",
+      "description": "HN 热度 160 分 · 290 条评论",
+      "usage": "",
+      "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "source": "Hacker News",
+      "hotness": 2,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "人工智能大爆发即将来临"
     },
     {
       "id": "hn-51002442",
@@ -1261,7 +1346,7 @@
         "Hacker News"
       ],
       "summary": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "description": "HN 热度 1714 分 · 515 条评论",
+      "description": "HN 热度 1739 分 · 520 条评论",
       "usage": "",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "source": "Hacker News",
@@ -1271,23 +1356,6 @@
       "summary_zh": "如果没有“防御访问”，克劳德将无法在我自己的网站上完成 XSS 审核"
     },
     {
-      "id": "hn-51012173",
-      "name": "Google got Gemini back to the frontier",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Google got Gemini back to the frontier",
-      "description": "HN 热度 454 分 · 227 条评论",
-      "usage": "",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "Hacker News",
-      "hotness": 5,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "谷歌让 Gemini 重返前沿"
-    },
-    {
       "id": "hn-51002896",
       "name": "Ask HN: Where did you move to from Claude Code",
       "category": "ai-tool",
@@ -1295,7 +1363,7 @@
         "Hacker News"
       ],
       "summary": "Ask HN: Where did you move to from Claude Code",
-      "description": "HN 热度 1330 分 · 534 条评论",
+      "description": "HN 热度 1362 分 · 544 条评论",
       "usage": "",
       "link": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News",
@@ -1305,6 +1373,142 @@
       "summary_zh": "问 HN：您从 Claude Code 搬到哪里"
     },
     {
+      "id": "hn-51020354",
+      "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "description": "HN 热度 508 分 · 403 条评论",
+      "usage": "",
+      "link": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "问 HN：“人工智能安全与护栏”最终会导致我们走向反乌托邦吗？"
+    },
+    {
+      "id": "hn-51023248",
+      "name": "What Claude 3D Builds produces",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "What Claude 3D Builds produces",
+      "description": "HN 热度 34 分 · 29 条评论",
+      "usage": "",
+      "link": "https://compilecad.com/claude-3d-builds",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "Claude 3D Builds 生产什么"
+    },
+    {
+      "id": "hn-51016411",
+      "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "description": "HN 热度 805 分 · 105 条评论",
+      "usage": "",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士"
+    },
+    {
+      "id": "hn-51012335",
+      "name": "Anthropic's Crypto-Notes",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Anthropic's Crypto-Notes",
+      "description": "HN 热度 219 分 · 84 条评论",
+      "usage": "",
+      "link": "https://github.com/anthropics/crypto-notes",
+      "source": "Hacker News",
+      "hotness": 2,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "Anthropic 的加密笔记"
+    },
+    {
+      "id": "hn-51021058",
+      "name": "Nobody should pay for cybersecurity models from frontier labs",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Nobody should pay for cybersecurity models from frontier labs",
+      "description": "HN 热度 31 分 · 13 条评论",
+      "usage": "",
+      "link": "https://zeroquarry.com/research/nobody-should-pay-for-cybersecurity-models-from-frontier-labs/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "没有人应该为前沿实验室的网络安全模型付费"
+    },
+    {
+      "id": "hn-51012173",
+      "name": "Google got Gemini back to the frontier",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Google got Gemini back to the frontier",
+      "description": "HN 热度 477 分 · 249 条评论",
+      "usage": "",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "谷歌让 Gemini 重返前沿"
+    },
+    {
+      "id": "hn-51019938",
+      "name": "Tell HN: Claude is stopping my everything",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Tell HN: Claude is stopping my everything",
+      "description": "HN 热度 1567 分 · 698 条评论",
+      "usage": "",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "告诉 HN：克劳德正在停止我的一切"
+    },
+    {
+      "id": "hn-51025030",
+      "name": "Tell HN: Anthropic doesn't need you forever",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Tell HN: Anthropic doesn't need you forever",
+      "description": "HN 热度 229 分 · 308 条评论",
+      "usage": "",
+      "link": "https://news.ycombinator.com/item?id=51025030",
+      "source": "Hacker News",
+      "hotness": 2,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "告诉 HN：人类并不永远需要你"
+    },
+    {
       "id": "hn-51009503",
       "name": "You probably want to train your own decision model",
       "category": "ai-other",
@@ -1312,7 +1516,7 @@
         "Hacker News"
       ],
       "summary": "You probably want to train your own decision model",
-      "description": "HN 热度 190 分 · 43 条评论",
+      "description": "HN 热度 201 分 · 46 条评论",
       "usage": "",
       "link": "https://www.gradiated.com/library/train-your-own-decision-model/",
       "source": "Hacker News",
@@ -1322,72 +1526,21 @@
       "summary_zh": "您可能想训练自己的决策模型"
     },
     {
-      "id": "hn-51012902",
-      "name": "My challenge to everyone making TLA+ model checkers",
+      "id": "hn-51027798",
+      "name": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
       "category": "ai-other",
       "tags": [
         "Hacker News"
       ],
-      "summary": "My challenge to everyone making TLA+ model checkers",
-      "description": "HN 热度 120 分 · 15 条评论",
+      "summary": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "description": "HN 热度 57 分 · 87 条评论",
       "usage": "",
-      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "source": "Hacker News",
-      "hotness": 1,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "我对每个制作 TLA+ 模型检查器的人提出的挑战"
-    },
-    {
-      "id": "hn-51018567",
-      "name": "JP Morgan AI Tracker report [pdf]",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "JP Morgan AI Tracker report [pdf]",
-      "description": "HN 热度 38 分 · 10 条评论",
-      "usage": "",
-      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "link": "https://gpumart.com/listings",
       "source": "Hacker News",
       "hotness": 1,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "摩根大通人工智能追踪报告 [pdf]"
-    },
-    {
-      "id": "hn-51010557",
-      "name": "Anthropic is speedrunning the \"trust\" problem",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Anthropic is speedrunning the \"trust\" problem",
-      "description": "HN 热度 328 分 · 173 条评论",
-      "usage": "",
-      "link": "https://news.ycombinator.com/item?id=51010557",
-      "source": "Hacker News",
-      "hotness": 3,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "人择正在加速解决“信任”问题"
-    },
-    {
-      "id": "hn-51015090",
-      "name": "An update on OpenAI's approach to safety cases",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "An update on OpenAI's approach to safety cases",
-      "description": "HN 热度 74 分 · 25 条评论",
-      "usage": "",
-      "link": "https://openai.com/index/openai-safety-cases-update/",
-      "source": "Hacker News",
-      "hotness": 1,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "OpenAI 安全案例方法的更新"
+      "summary_zh": "2手GPU市场蓬勃发展是否是AI需求停滞的迹象？"
     },
     {
       "id": "hn-51000839",
@@ -1397,7 +1550,7 @@
         "Hacker News"
       ],
       "summary": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "description": "HN 热度 1205 分 · 641 条评论",
+      "description": "HN 热度 1223 分 · 650 条评论",
       "usage": "",
       "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "source": "Hacker News",
@@ -1407,57 +1560,6 @@
       "summary_zh": "DeepSeek 的价格可能会导致 Anthropic 影响政府法规"
     },
     {
-      "id": "hn-51011848",
-      "name": "I do not consent to be governed by AI corporations",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "I do not consent to be governed by AI corporations",
-      "description": "HN 热度 456 分 · 227 条评论",
-      "usage": "",
-      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News",
-      "hotness": 5,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "我不同意接受人工智能公司的管辖"
-    },
-    {
-      "id": "hn-51009951",
-      "name": "Claude Opus 5.6 requires data retention by default",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Claude Opus 5.6 requires data retention by default",
-      "description": "HN 热度 653 分 · 275 条评论",
-      "usage": "",
-      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "Hacker News",
-      "hotness": 5,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "Claude Opus 5.6 默认要求保留数据"
-    },
-    {
-      "id": "hn-51013783",
-      "name": "Making AI represent knowledge more accurately using less space",
-      "category": "ai-other",
-      "tags": [
-        "Hacker News"
-      ],
-      "summary": "Making AI represent knowledge more accurately using less space",
-      "description": "HN 热度 65 分 · 14 条评论",
-      "usage": "",
-      "link": "https://arxiv.org/abs/2612.32595",
-      "source": "Hacker News",
-      "hotness": 1,
-      "date": "2026-12-22",
-      "sourceType": "auto",
-      "summary_zh": "让人工智能用更少的空间更准确地表达知识"
-    },
-    {
       "id": "hn-51000025",
       "name": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "category": "ai-other",
@@ -1465,7 +1567,7 @@
         "Hacker News"
       ],
       "summary": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-      "description": "HN 热度 237 分 · 54 条评论",
+      "description": "HN 热度 240 分 · 55 条评论",
       "usage": "",
       "link": "https://mesmer.tools/free-tools/tts-generator",
       "source": "Hacker News",
@@ -1482,7 +1584,7 @@
         "Hacker News"
       ],
       "summary": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "description": "HN 热度 138 分 · 25 条评论",
+      "description": "HN 热度 141 分 · 26 条评论",
       "usage": "",
       "link": "https://github.com/day50-dev/unrefuse",
       "source": "Hacker News",
@@ -1504,7 +1606,7 @@
         "development"
       ],
       "summary": "A collective list of free APIs",
-      "description": "⭐ 506018 stars · Python · api, apis, dataset, development",
+      "description": "⭐ 506076 stars · Python · api, apis, dataset, development",
       "usage": "",
       "link": "https://github.com/public-apis/public-apis",
       "source": "GitHub",
@@ -1526,7 +1628,7 @@
         "computer-science"
       ],
       "summary": "A complete computer science study plan to become a software engineer.",
-      "description": "⭐ 366059 stars · 未知语言 · algorithm, algorithms, coding-interview, coding-interviews",
+      "description": "⭐ 366082 stars · 未知语言 · algorithm, algorithms, coding-interview, coding-interviews",
       "usage": "",
       "link": "https://github.com/jwasham/coding-interview-university",
       "source": "GitHub",
@@ -1548,7 +1650,7 @@
         "obra"
       ],
       "summary": "An agentic skills framework & software development methodology that works.",
-      "description": "⭐ 342658 stars · Shell · ai, brainstorming, coding, obra",
+      "description": "⭐ 342877 stars · Shell · ai, brainstorming, coding, obra",
       "usage": "",
       "link": "https://github.com/obra/superpowers",
       "source": "GitHub",
@@ -1570,7 +1672,7 @@
         "anthropic"
       ],
       "summary": "The agent that grows with you",
-      "description": "⭐ 275629 stars · Python · ai, ai-agent, ai-agents, anthropic",
+      "description": "⭐ 275731 stars · Python · ai, ai-agent, ai-agents, anthropic",
       "usage": "",
       "link": "https://github.com/NousResearch/hermes-agent",
       "source": "GitHub",
@@ -1592,7 +1694,7 @@
         "claude-code"
       ],
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "description": "⭐ 218604 stars · JavaScript · agent-skills, ai-agents, claude, claude-code",
+      "description": "⭐ 218824 stars · JavaScript · agent-skills, ai-agents, claude, claude-code",
       "usage": "",
       "link": "https://github.com/DietrichGebert/ponytail",
       "source": "GitHub",
@@ -1614,7 +1716,7 @@
         "sponsorblock"
       ],
       "summary": "A feature-rich command-line audio/video downloader",
-      "description": "⭐ 217724 stars · Python · cli, downloader, python, sponsorblock",
+      "description": "⭐ 217826 stars · Python · cli, downloader, python, sponsorblock",
       "usage": "",
       "link": "https://github.com/yt-dlp/yt-dlp",
       "source": "GitHub",
@@ -1636,7 +1738,7 @@
         "cli"
       ],
       "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "description": "⭐ 215040 stars · TypeScript · ai, apis, automation, cli",
+      "description": "⭐ 215093 stars · TypeScript · ai, apis, automation, cli",
       "usage": "",
       "link": "https://github.com/n8n-io/n8n",
       "source": "GitHub",
@@ -1658,7 +1760,7 @@
         "curriculum"
       ],
       "summary": "🎓 Path to a free self-taught education in Computer Science!",
-      "description": "⭐ 213938 stars · HTML · awesome-list, computer-science, courses, curriculum",
+      "description": "⭐ 213954 stars · HTML · awesome-list, computer-science, courses, curriculum",
       "usage": "",
       "link": "https://github.com/ossu/computer-science",
       "source": "GitHub",
@@ -1680,7 +1782,7 @@
         "markdown"
       ],
       "summary": "Python tool for converting files and office documents to Markdown.",
-      "description": "⭐ 203876 stars · Python · autogen, autogen-extension, langchain, markdown",
+      "description": "⭐ 204024 stars · Python · autogen, autogen-extension, langchain, markdown",
       "usage": "",
       "link": "https://github.com/microsoft/markitdown",
       "source": "GitHub",
@@ -1702,7 +1804,7 @@
         "golang"
       ],
       "summary": "A curated list of awesome Go frameworks, libraries and software",
-      "description": "⭐ 201304 stars · Go · awesome, awesome-list, go, golang",
+      "description": "⭐ 201399 stars · Go · awesome, awesome-list, go, golang",
       "usage": "",
       "link": "https://github.com/avelino/awesome-go",
       "source": "GitHub",
@@ -1720,12 +1822,12 @@
         "Shell"
       ],
       "summary": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "description": "⭐ 177459 stars · Shell · 无标签",
+      "description": "⭐ 177531 stars · Shell · 无标签",
       "usage": "",
       "link": "https://github.com/msitarzewski/agency-agents",
       "source": "GitHub",
       "hotness": 5,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "触手可及的完整人工智能机构 - 从前端向导到 Reddit 社区忍者，从奇思妙想的注入者到现实检查者。每个代理都是一位具有个性、流程和经过验证的可交付成果的专业专家。"
     },
@@ -1742,7 +1844,7 @@
         "agentic-workflow"
       ],
       "summary": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "description": "⭐ 163587 stars · Python · agent, agentic-ai, agentic-framework, agentic-workflow",
+      "description": "⭐ 163600 stars · Python · agent, agentic-ai, agentic-framework, agentic-workflow",
       "usage": "",
       "link": "https://github.com/langgenius/dify",
       "source": "GitHub",
@@ -1764,7 +1866,7 @@
         "large-language-models"
       ],
       "summary": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "description": "⭐ 157453 stars · Python · agents, chatgpt, generative-ai, large-language-models",
+      "description": "⭐ 157458 stars · Python · agents, chatgpt, generative-ai, large-language-models",
       "usage": "",
       "link": "https://github.com/langflow-ai/langflow",
       "source": "GitHub",
@@ -1786,7 +1888,7 @@
         "python"
       ],
       "summary": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "description": "⭐ 152654 stars · Python · ai, comfy, comfyui, python",
+      "description": "⭐ 152711 stars · Python · ai, comfy, comfyui, python",
       "usage": "",
       "link": "https://github.com/Comfy-Org/ComfyUI",
       "source": "GitHub",
@@ -1808,7 +1910,7 @@
         "rag"
       ],
       "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "description": "⭐ 149076 stars · Python · agents, llms, python, rag",
+      "description": "⭐ 149144 stars · Python · agents, llms, python, rag",
       "usage": "",
       "link": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "source": "GitHub",
@@ -1828,7 +1930,7 @@
         "free-for-developers"
       ],
       "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-      "description": "⭐ 146358 stars · HTML · awesome-list, free-for-developers",
+      "description": "⭐ 146378 stars · HTML · awesome-list, free-for-developers",
       "usage": "",
       "link": "https://github.com/ripienaar/free-for-dev",
       "source": "GitHub",
@@ -1850,12 +1952,12 @@
         "drawing"
       ],
       "summary": "Virtual whiteboard for sketching hand-drawn like diagrams",
-      "description": "⭐ 137921 stars · TypeScript · canvas, collaboration, diagrams, drawing",
+      "description": "⭐ 137947 stars · TypeScript · canvas, collaboration, diagrams, drawing",
       "usage": "",
       "link": "https://github.com/excalidraw/excalidraw",
       "source": "GitHub",
       "hotness": 5,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "用于绘制手绘图的虚拟白板"
     },
@@ -1872,7 +1974,7 @@
         "claude-code"
       ],
       "summary": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "description": "⭐ 132700 stars · JavaScript · agent-skills, ai-agents, anti-slop, claude-code",
+      "description": "⭐ 132899 stars · JavaScript · agent-skills, ai-agents, anti-slop, claude-code",
       "usage": "",
       "link": "https://github.com/Leonxlnx/taste-skill",
       "source": "GitHub",
@@ -1894,7 +1996,7 @@
         "design"
       ],
       "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "description": "⭐ 129985 stars · Rust · agent-skills, ai, anti-slop, design",
+      "description": "⭐ 130161 stars · Rust · agent-skills, ai, anti-slop, design",
       "usage": "",
       "link": "https://github.com/pbakaus/impeccable",
       "source": "GitHub",
@@ -1912,7 +2014,7 @@
         "TypeScript"
       ],
       "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "description": "⭐ 128805 stars · TypeScript · 无标签",
+      "description": "⭐ 128939 stars · TypeScript · 无标签",
       "usage": "",
       "link": "https://github.com/earendil-works/pi",
       "source": "GitHub",
@@ -1934,12 +2036,12 @@
         "codex"
       ],
       "summary": "Production-grade engineering skills for AI coding agents.",
-      "description": "⭐ 126394 stars · JavaScript · agent-skills, antigravity, claude-code, codex",
+      "description": "⭐ 126480 stars · JavaScript · agent-skills, antigravity, claude-code, codex",
       "usage": "",
       "link": "https://github.com/addyosmani/agent-skills",
       "source": "GitHub",
       "hotness": 5,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "AI 编码代理的生产级工程技能。"
     },
@@ -1956,7 +2058,7 @@
         "browser-automation"
       ],
       "summary": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
-      "description": "⭐ 124180 stars · Python · ai-agents, ai-tools, browser-agent, browser-automation",
+      "description": "⭐ 124211 stars · Python · ai-agents, ai-tools, browser-agent, browser-automation",
       "usage": "",
       "link": "https://github.com/browser-use/browser-use",
       "source": "GitHub",
@@ -1978,7 +2080,7 @@
         "anthropic"
       ],
       "summary": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "description": "⭐ 123920 stars · TypeScript · ai, ai-agents, ai-memory, anthropic",
+      "description": "⭐ 123965 stars · TypeScript · ai, ai-agents, ai-memory, anthropic",
       "usage": "",
       "link": "https://github.com/thedotmack/claude-mem",
       "source": "GitHub",
@@ -2000,7 +2102,7 @@
         "automation"
       ],
       "summary": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "description": "⭐ 123124 stars · Python · agent-infrastructure, ai-agent, ai-search, automation",
+      "description": "⭐ 123199 stars · Python · agent-infrastructure, ai-agent, ai-search, automation",
       "usage": "",
       "link": "https://github.com/Panniantong/Agent-Reach",
       "source": "GitHub",
@@ -2022,7 +2124,7 @@
         "apps"
       ],
       "summary": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "description": "⭐ 121559 stars · Swift · app, apple, application, apps",
+      "description": "⭐ 121590 stars · Swift · app, apple, application, apps",
       "usage": "",
       "link": "https://github.com/jaywcjlove/awesome-mac",
       "source": "GitHub",
@@ -2044,7 +2146,7 @@
         "claude-code-for-design"
       ],
       "summary": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "description": "⭐ 113192 stars · TypeScript · agent-skills, ai-design, byok, claude-code-for-design",
+      "description": "⭐ 113257 stars · TypeScript · agent-skills, ai-design, byok, claude-code-for-design",
       "usage": "",
       "link": "https://github.com/nexu-io/open-design",
       "source": "GitHub",
@@ -2066,7 +2168,7 @@
         "ai-video"
       ],
       "summary": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "description": "⭐ 112583 stars · TypeScript · agent-skills, ai, ai-agents, ai-video",
+      "description": "⭐ 112854 stars · TypeScript · agent-skills, ai, ai-agents, ai-video",
       "usage": "",
       "link": "https://github.com/heygen-com/hyperframes",
       "source": "GitHub",
@@ -2088,7 +2190,7 @@
         "crawler"
       ],
       "summary": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
-      "description": "⭐ 110342 stars · Python · ai, ai-scraping, automation, crawler",
+      "description": "⭐ 110381 stars · Python · ai, ai-scraping, automation, crawler",
       "usage": "",
       "link": "https://github.com/D4Vinci/Scrapling",
       "source": "GitHub",
@@ -2110,7 +2212,7 @@
         "gemini"
       ],
       "summary": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "description": "⭐ 110204 stars · TypeScript · ai, ai-agents, cli, gemini",
+      "description": "⭐ 110205 stars · TypeScript · ai, ai-agents, cli, gemini",
       "usage": "",
       "link": "https://github.com/google-gemini/gemini-cli",
       "source": "GitHub",
@@ -2132,7 +2234,7 @@
         "deepseek-harness"
       ],
       "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-      "description": "⭐ 101165 stars · JavaScript · ai-agents, ai-gateway, deepseek, deepseek-harness",
+      "description": "⭐ 101259 stars · JavaScript · ai-agents, ai-gateway, deepseek, deepseek-harness",
       "usage": "",
       "link": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "source": "GitHub",
@@ -2150,7 +2252,7 @@
         "mcp"
       ],
       "summary": "A collection of MCP servers.",
-      "description": "⭐ 99519 stars · 未知语言 · ai, mcp",
+      "description": "⭐ 99529 stars · 未知语言 · ai, mcp",
       "usage": "",
       "link": "https://github.com/punkpeye/awesome-mcp-servers",
       "source": "GitHub",
@@ -2172,7 +2274,7 @@
         "gemini-cli-extension"
       ],
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "description": "⭐ 96079 stars · TypeScript · agent, ai, dashboard, gemini-cli-extension",
+      "description": "⭐ 96089 stars · TypeScript · agent, ai, dashboard, gemini-cli-extension",
       "usage": "",
       "link": "https://github.com/koala73/worldmonitor",
       "source": "GitHub",
@@ -2190,7 +2292,7 @@
         "TypeScript"
       ],
       "summary": "Model Context Protocol Reference Servers",
-      "description": "⭐ 93122 stars · TypeScript · 无标签",
+      "description": "⭐ 93133 stars · TypeScript · 无标签",
       "usage": "",
       "link": "https://github.com/modelcontextprotocol/servers",
       "source": "GitHub",
@@ -2212,7 +2314,7 @@
         "claude"
       ],
       "summary": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-      "description": "⭐ 90587 stars · Python · agent, agentic-ai, ai, claude",
+      "description": "⭐ 90661 stars · Python · agent, agentic-ai, ai, claude",
       "usage": "",
       "link": "https://github.com/OpenMontageInc/OpenMontage",
       "source": "GitHub",
@@ -2234,7 +2336,7 @@
         "ats"
       ],
       "summary": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "description": "⭐ 90203 stars · JavaScript · agent-skills, ai-agent, ai-job-search, ats",
+      "description": "⭐ 90284 stars · JavaScript · agent-skills, ai-agent, ai-job-search, ats",
       "usage": "",
       "link": "https://github.com/career-ops-hq/career-ops",
       "source": "GitHub",
@@ -2256,7 +2358,7 @@
         "crawler"
       ],
       "summary": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-      "description": "⭐ 89345 stars · Python · ai, ai-agents, crawl4ai-cloud, crawler",
+      "description": "⭐ 89357 stars · Python · ai, ai-agents, crawl4ai-cloud, crawler",
       "usage": "",
       "link": "https://github.com/unclecode/crawl4ai",
       "source": "GitHub",
@@ -2278,7 +2380,7 @@
         "automation"
       ],
       "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "description": "⭐ 86977 stars · Python · agent-skills, ai-agents, artificial-intelligence, automation",
+      "description": "⭐ 87088 stars · Python · agent-skills, ai-agents, artificial-intelligence, automation",
       "usage": "",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "source": "GitHub",
@@ -2300,7 +2402,7 @@
         "image-editor"
       ],
       "summary": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "description": "⭐ 85660 stars · Rust · art, image-editing, image-editing-software, image-editor",
+      "description": "⭐ 85718 stars · Rust · art, image-editing, image-editing-software, image-editor",
       "usage": "",
       "link": "https://github.com/storytold/photocraft",
       "source": "GitHub",
@@ -2322,7 +2424,7 @@
         "extract-data"
       ],
       "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "description": "⭐ 85617 stars · Python · ai4science, document-analysis, docx, extract-data",
+      "description": "⭐ 85627 stars · Python · ai4science, document-analysis, docx, extract-data",
       "usage": "",
       "link": "https://github.com/opendatalab/MinerU",
       "source": "GitHub",
@@ -2344,7 +2446,7 @@
         "agentic-workflow"
       ],
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "description": "⭐ 85018 stars · TypeScript · agent-memory, agent-orchestration, agentic-ai, agentic-workflow",
+      "description": "⭐ 85066 stars · TypeScript · agent-memory, agent-orchestration, agentic-ai, agentic-workflow",
       "usage": "",
       "link": "https://github.com/ruvnet/ruflo",
       "source": "GitHub",
@@ -2366,7 +2468,7 @@
         "deepseek"
       ],
       "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "description": "⭐ 85012 stars · Python · agent, ai, chatgpt, deepseek",
+      "description": "⭐ 85047 stars · Python · agent, ai, chatgpt, deepseek",
       "usage": "",
       "link": "https://github.com/unslothai/unsloth",
       "source": "GitHub",
@@ -2388,7 +2490,7 @@
         "claude-code"
       ],
       "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "description": "⭐ 82499 stars · Python · agent, ai, anthropic, claude-code",
+      "description": "⭐ 82515 stars · Python · agent, ai, anthropic, claude-code",
       "usage": "",
       "link": "https://github.com/headroomlabs-ai/headroom",
       "source": "GitHub",
@@ -2406,7 +2508,7 @@
         "Jupyter Notebook"
       ],
       "summary": "A latent text-to-image diffusion model",
-      "description": "⭐ 73632 stars · Jupyter Notebook · 无标签",
+      "description": "⭐ 73633 stars · Jupyter Notebook · 无标签",
       "usage": "",
       "link": "https://github.com/CompVis/stable-diffusion",
       "source": "GitHub",
@@ -2428,7 +2530,7 @@
         "vibe-coding"
       ],
       "summary": "Context7 Platform -- Up-to-date docs for AI agents",
-      "description": "⭐ 66860 stars · TypeScript · llm, mcp, mcp-server, vibe-coding",
+      "description": "⭐ 66872 stars · TypeScript · llm, mcp, mcp-server, vibe-coding",
       "usage": "",
       "link": "https://github.com/upstash/context7",
       "source": "GitHub",
@@ -2450,7 +2552,7 @@
         "deepseek"
       ],
       "summary": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
-      "description": "⭐ 64698 stars · TypeScript · ai, bark, data-analysis, deepseek",
+      "description": "⭐ 64719 stars · TypeScript · ai, bark, data-analysis, deepseek",
       "usage": "",
       "link": "https://github.com/sansan0/TrendRadar",
       "source": "GitHub",
@@ -2471,7 +2573,7 @@
         "debugging"
       ],
       "summary": "Chrome DevTools for coding agents",
-      "description": "⭐ 64144 stars · TypeScript · browser, chrome, chrome-devtools, debugging",
+      "description": "⭐ 64245 stars · TypeScript · browser, chrome, chrome-devtools, debugging",
       "usage": "",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "source": "GitHub",
@@ -2493,7 +2595,7 @@
         "aiagentframework"
       ],
       "summary": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-      "description": "⭐ 62164 stars · Python · agents, ai, ai-agents, aiagentframework",
+      "description": "⭐ 62187 stars · Python · agents, ai, ai-agents, aiagentframework",
       "usage": "",
       "link": "https://github.com/crewAIInc/crewAI",
       "source": "GitHub",
@@ -2537,7 +2639,7 @@
         "code-review-assistant"
       ],
       "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "description": "⭐ 60216 stars · Go · agent, agent-skills, code-review, code-review-assistant",
+      "description": "⭐ 60327 stars · Go · agent, agent-skills, code-review, code-review-assistant",
       "usage": "",
       "link": "https://github.com/alibaba/open-code-review",
       "source": "GitHub",
@@ -2559,7 +2661,7 @@
         "mcp"
       ],
       "summary": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
-      "description": "⭐ 58105 stars · Rust · acp, ai, ai-agents, mcp",
+      "description": "⭐ 58135 stars · Rust · acp, ai, ai-agents, mcp",
       "usage": "",
       "link": "https://github.com/aaif-goose/goose",
       "source": "GitHub",
@@ -2581,7 +2683,7 @@
         "en"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 34,632 下载 · ❤ 2,463 点赞 · image-text-to-text",
+      "description": "⬇ 34,632 下载 · ❤ 2,527 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "source": "Hugging Face",
@@ -2603,7 +2705,7 @@
         "image-text-to-text"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 45,627 下载 · ❤ 1,577 点赞 · image-text-to-text",
+      "description": "⬇ 45,627 下载 · ❤ 1,636 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
       "source": "Hugging Face",
@@ -2625,7 +2727,7 @@
         "text-generation"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 175,509 下载 · ❤ 4,794 点赞 · image-text-to-text",
+      "description": "⬇ 175,509 下载 · ❤ 4,841 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "source": "Hugging Face",
@@ -2647,7 +2749,7 @@
         "image-text-to-text"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 496,288 下载 · ❤ 11,384 点赞 · image-text-to-text",
+      "description": "⬇ 496,288 下载 · ❤ 11,454 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "source": "Hugging Face",
@@ -2669,7 +2771,7 @@
         "text-generation"
       ],
       "summary": "text-generation",
-      "description": "⬇ 14,012 下载 · ❤ 881 点赞 · text-generation",
+      "description": "⬇ 14,012 下载 · ❤ 914 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "source": "Hugging Face",
@@ -2691,7 +2793,7 @@
         "en"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 8,832 下载 · ❤ 893 点赞 · image-text-to-text",
+      "description": "⬇ 8,832 下载 · ❤ 912 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "source": "Hugging Face",
@@ -2713,7 +2815,7 @@
         "image-to-3d"
       ],
       "summary": "image-to-3d",
-      "description": "⬇ 75,403 下载 · ❤ 903 点赞 · image-to-3d",
+      "description": "⬇ 75,403 下载 · ❤ 931 点赞 · image-to-3d",
       "usage": "",
       "link": "https://huggingface.co/apple/FLiTo",
       "source": "Hugging Face",
@@ -2735,9 +2837,53 @@
         "meta"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 2,408,280 下载 · ❤ 775 点赞 · image-text-to-text",
+      "description": "⬇ 2,408,280 下载 · ❤ 804 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-zai-org/GLM-5.4",
+      "name": "zai-org/GLM-5.4",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "transformers",
+        "safetensors",
+        "glm_loop",
+        "text-generation"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 328 下载 · ❤ 494 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hugging Face",
+      "hotness": 2,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "gguf",
+        "imatrix",
+        "gsq",
+        "rco"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 2,794,246 下载 · ❤ 912 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "source": "Hugging Face",
       "hotness": 5,
       "date": "2026-12-23",
@@ -2757,7 +2903,7 @@
         "conversational"
       ],
       "summary": "text-generation",
-      "description": "⬇ 386,094 下载 · ❤ 854 点赞 · text-generation",
+      "description": "⬇ 386,094 下载 · ❤ 880 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/LoyalAI/loyal-6gb",
       "source": "Hugging Face",
@@ -2765,28 +2911,6 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "文本生成"
-    },
-    {
-      "id": "hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "gguf",
-        "imatrix",
-        "gsq",
-        "rco"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 2,794,246 下载 · ❤ 863 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
     },
     {
       "id": "hf-Lightricks/LTX-2.5",
@@ -2801,7 +2925,7 @@
         "video-to-video"
       ],
       "summary": "image-to-video",
-      "description": "⬇ 3,635,176 下载 · ❤ 16,917 点赞 · image-to-video",
+      "description": "⬇ 3,635,176 下载 · ❤ 16,964 点赞 · image-to-video",
       "usage": "",
       "link": "https://huggingface.co/Lightricks/LTX-2.5",
       "source": "Hugging Face",
@@ -2823,7 +2947,7 @@
         "qwen4"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 17,709,500 下载 · ❤ 4,792 点赞 · image-text-to-text",
+      "description": "⬇ 17,709,500 下载 · ❤ 4,827 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "source": "Hugging Face",
@@ -2845,7 +2969,7 @@
         "qwen4_moe"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 42,293,579 下载 · ❤ 4,656 点赞 · image-text-to-text",
+      "description": "⬇ 42,293,579 下载 · ❤ 4,686 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
       "source": "Hugging Face",
@@ -2866,35 +2990,13 @@
         "en"
       ],
       "summary": "HF 热门模型 · 下载 2,878,471",
-      "description": "⬇ 2,878,471 下载 · ❤ 485 点赞 · 多模态",
+      "description": "⬇ 2,878,471 下载 · ❤ 506 点赞 · 多模态",
       "usage": "",
       "link": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
       "source": "Hugging Face",
       "hotness": 5,
       "date": "2026-12-23",
       "sourceType": "auto"
-    },
-    {
-      "id": "hf-ACE-Music/ACE-Music-V1-Flash",
-      "name": "ACE-Music/ACE-Music-V1-Flash",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "text-to-audio",
-        "ace-music",
-        "safetensors",
-        "music",
-        "music-generation"
-      ],
-      "summary": "text-to-audio",
-      "description": "⬇ 14,596 下载 · ❤ 1,390 点赞 · text-to-audio",
-      "usage": "",
-      "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本转音频"
     },
     {
       "id": "hf-GeneralReasoning/Relic-Y2K-20B-Chat",
@@ -2909,7 +3011,7 @@
         "text-generation"
       ],
       "summary": "text-generation",
-      "description": "⬇ 3,354 下载 · ❤ 446 点赞 · text-generation",
+      "description": "⬇ 3,354 下载 · ❤ 463 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
       "source": "Hugging Face",
@@ -2919,26 +3021,26 @@
       "summary_zh": "文本生成"
     },
     {
-      "id": "hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "id": "hf-ACE-Music/ACE-Music-V1-Flash",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
       "category": "ai-model",
       "tags": [
         "Hugging Face",
-        "image-text-to-text",
-        "gguf",
-        "gsq",
-        "rco",
-        "quantization"
+        "text-to-audio",
+        "ace-music",
+        "safetensors",
+        "music",
+        "music-generation"
       ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 6,850,627 下载 · ❤ 2,688 点赞 · image-text-to-text",
+      "summary": "text-to-audio",
+      "description": "⬇ 14,596 下载 · ❤ 1,406 点赞 · text-to-audio",
       "usage": "",
-      "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "link": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
       "source": "Hugging Face",
-      "hotness": 5,
+      "hotness": 3,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "文本生成"
+      "summary_zh": "文本转音频"
     },
     {
       "id": "hf-meta-models/Muse-Glimmer-1.5-30B-GGUF",
@@ -2953,7 +3055,7 @@
         "arxiv:2609.19969"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 1,389,125 下载 · ❤ 407 点赞 · image-text-to-text",
+      "description": "⬇ 1,389,125 下载 · ❤ 427 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
       "source": "Hugging Face",
@@ -2975,7 +3077,7 @@
         "quantization"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 304,744 下载 · ❤ 275 点赞 · image-text-to-text",
+      "description": "⬇ 304,744 下载 · ❤ 319 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
       "source": "Hugging Face",
@@ -2983,6 +3085,48 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 6,850,627 下载 · ❤ 2,709 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-jesdga/Mistral-5-Nano-Basalt",
+      "name": "jesdga/Mistral-5-Nano-Basalt",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "basalt",
+        "mistral5",
+        "moe",
+        "base_model:mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      ],
+      "summary": "HF 热门模型 · 下载 800,162",
+      "description": "⬇ 800,162 下载 · ❤ 393 点赞 · 多模态",
+      "usage": "",
+      "link": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto"
     },
     {
       "id": "hf-ideogram-ai/Ideogram-4.6-dev-Comfy",
@@ -2997,7 +3141,7 @@
         "image-to-image"
       ],
       "summary": "image-to-image",
-      "description": "⬇ 550,095 下载 · ❤ 1,620 点赞 · image-to-image",
+      "description": "⬇ 550,095 下载 · ❤ 1,646 点赞 · image-to-image",
       "usage": "",
       "link": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "source": "Hugging Face",
@@ -3005,48 +3149,6 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "图像到图像"
-    },
-    {
-      "id": "hf-jesdga/Mistral-5-Nano-Basalt",
-      "name": "jesdga/Mistral-5-Nano-Basalt",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "basalt",
-        "mistral5",
-        "moe",
-        "base_model:mistralai/NemoChonk-Nano-95B-A7B-Preview"
-      ],
-      "summary": "HF 热门模型 · 下载 800,162",
-      "description": "⬇ 800,162 下载 · ❤ 374 点赞 · 多模态",
-      "usage": "",
-      "link": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto"
-    },
-    {
-      "id": "hf-DataifyResearch/Minimax-h3_Singularity_V3",
-      "name": "DataifyResearch/Minimax-h3_Singularity_V3",
-      "category": "ai-video",
-      "tags": [
-        "Hugging Face",
-        "image-to-video",
-        "minimax-h3",
-        "singularity",
-        "video-generation",
-        "reference-to-video"
-      ],
-      "summary": "image-to-video",
-      "description": "⬇ 471,075 下载 · ❤ 309 点赞 · image-to-video",
-      "usage": "",
-      "link": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像到视频"
     },
     {
       "id": "hf-HuggingFaceSwarms/SmolSwarm-9B",
@@ -3061,7 +3163,7 @@
         "image-text-to-text"
       ],
       "summary": "text-generation",
-      "description": "⬇ 2,471 下载 · ❤ 388 点赞 · text-generation",
+      "description": "⬇ 2,471 下载 · ❤ 399 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B",
       "source": "Hugging Face",
@@ -3071,26 +3173,26 @@
       "summary_zh": "文本生成"
     },
     {
-      "id": "hf-naklecha/caramel-2",
-      "name": "naklecha/caramel-2",
-      "category": "ai-other",
+      "id": "hf-DataifyResearch/Minimax-h3_Singularity_V3",
+      "name": "DataifyResearch/Minimax-h3_Singularity_V3",
+      "category": "ai-video",
       "tags": [
         "Hugging Face",
-        "text-to-speech",
-        "mlx",
-        "safetensors",
-        "text-to-speech",
-        "tts"
+        "image-to-video",
+        "minimax-h3",
+        "singularity",
+        "video-generation",
+        "reference-to-video"
       ],
-      "summary": "text-to-speech",
-      "description": "⬇ 8,044 下载 · ❤ 471 点赞 · text-to-speech",
+      "summary": "image-to-video",
+      "description": "⬇ 471,075 下载 · ❤ 328 点赞 · image-to-video",
       "usage": "",
-      "link": "https://huggingface.co/naklecha/caramel-2",
+      "link": "https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3",
       "source": "Hugging Face",
-      "hotness": 3,
+      "hotness": 5,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "文本转语音"
+      "summary_zh": "图像到视频"
     },
     {
       "id": "hf-black-forest-labs/flux-3-image-klein-comfy",
@@ -3105,7 +3207,7 @@
         "image-editing"
       ],
       "summary": "image-to-image",
-      "description": "⬇ 1,065,407 下载 · ❤ 5,617 点赞 · image-to-image",
+      "description": "⬇ 1,065,407 下载 · ❤ 5,657 点赞 · image-to-image",
       "usage": "",
       "link": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
       "source": "Hugging Face",
@@ -3127,7 +3229,7 @@
         "base_model:Qwen/Qwen-Image-Edit-2509"
       ],
       "summary": "image-to-image",
-      "description": "⬇ 670,630 下载 · ❤ 369 点赞 · image-to-image",
+      "description": "⬇ 670,630 下载 · ❤ 387 点赞 · image-to-image",
       "usage": "",
       "link": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
       "source": "Hugging Face",
@@ -3135,70 +3237,6 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "图像到图像"
-    },
-    {
-      "id": "hf-banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "text-generation",
-        "gguf",
-        "qwen4",
-        "qwen4-35b-a3b",
-        "fable-5"
-      ],
-      "summary": "text-generation",
-      "description": "⬇ 849,486 下载 · ❤ 675 点赞 · text-generation",
-      "usage": "",
-      "link": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本生成"
-    },
-    {
-      "id": "hf-Sandflow/dust-research-v1-9b",
-      "name": "Sandflow/dust-research-v1-9b",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "qwen3_5",
-        "image-text-to-text"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 4,499 下载 · ❤ 525 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/Sandflow/dust-research-v1-9b",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "vllm",
-        "safetensors",
-        "ministral3",
-        "nvidia"
-      ],
-      "summary": "HF 热门模型 · 下载 5,244",
-      "description": "⬇ 5,244 下载 · ❤ 530 点赞 · 多模态",
-      "usage": "",
-      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto"
     },
     {
       "id": "hf-meta-models/Muse-Glimmer-1.5-30B-NVFP4",
@@ -3213,7 +3251,7 @@
         "modelopt"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 22,615 下载 · ❤ 298 点赞 · image-text-to-text",
+      "description": "⬇ 22,615 下载 · ❤ 315 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4",
       "source": "Hugging Face",
@@ -3234,13 +3272,35 @@
         "human-pose-estimation"
       ],
       "summary": "HF 热门模型 · 下载 28,114",
-      "description": "⬇ 28,114 下载 · ❤ 3,781 点赞 · 多模态",
+      "description": "⬇ 28,114 下载 · ❤ 3,802 点赞 · 多模态",
       "usage": "",
       "link": "https://huggingface.co/facebook/sam-3d-body-dinov3",
       "source": "Hugging Face",
       "hotness": 4,
       "date": "2026-12-23",
       "sourceType": "auto"
+    },
+    {
+      "id": "hf-banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "name": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "gguf",
+        "qwen4",
+        "qwen4-35b-a3b",
+        "fable-5"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 849,486 下载 · ❤ 695 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
     },
     {
       "id": "hf-sabicap/sabi-noema-1.5",
@@ -3255,7 +3315,7 @@
         "coding"
       ],
       "summary": "text-generation",
-      "description": "⬇ 2,245 下载 · ❤ 357 点赞 · text-generation",
+      "description": "⬇ 2,245 下载 · ❤ 368 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/sabicap/sabi-noema-1.5",
       "source": "Hugging Face",
@@ -3265,70 +3325,24 @@
       "summary_zh": "文本生成"
     },
     {
-      "id": "hf-perplexity-ai/hydra-1-flash",
-      "name": "perplexity-ai/hydra-1-flash",
+      "id": "hf-nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+      "name": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "category": "ai-other",
       "tags": [
         "Hugging Face",
-        "text-generation",
+        "vllm",
         "safetensors",
-        "glm5_next",
-        "agents",
-        "multi-agent"
+        "ministral3",
+        "nvidia"
       ],
-      "summary": "text-generation",
-      "description": "⬇ 2,152 下载 · ❤ 320 点赞 · text-generation",
+      "summary": "HF 热门模型 · 下载 5,244",
+      "description": "⬇ 5,244 下载 · ❤ 538 点赞 · 多模态",
       "usage": "",
-      "link": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "source": "Hugging Face",
       "hotness": 3,
       "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本生成"
-    },
-    {
-      "id": "hf-facebook/ActionMeshV2",
-      "name": "facebook/ActionMeshV2",
-      "category": "ai-video",
-      "tags": [
-        "Hugging Face",
-        "image-to-3d",
-        "safetensors",
-        "custom",
-        "video-to-4D",
-        "4d"
-      ],
-      "summary": "image-to-3d",
-      "description": "⬇ 1,635 下载 · ❤ 208 点赞 · image-to-3d",
-      "usage": "",
-      "link": "https://huggingface.co/facebook/ActionMeshV2",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像转 3D"
-    },
-    {
-      "id": "hf-KingNish/Chotu-TTS-v0.3",
-      "name": "KingNish/Chotu-TTS-v0.3",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "text-to-speech",
-        "onnx",
-        "text-to-speech",
-        "tts",
-        "streaming"
-      ],
-      "summary": "text-to-speech",
-      "description": "⬇ 2,557 下载 · ❤ 353 点赞 · text-to-speech",
-      "usage": "",
-      "link": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本转语音"
+      "sourceType": "auto"
     },
     {
       "id": "hf-google/embeddinggemma-biomed",
@@ -3343,7 +3357,7 @@
         "feature-extraction"
       ],
       "summary": "feature-extraction",
-      "description": "⬇ 2,017 下载 · ❤ 333 点赞 · feature-extraction",
+      "description": "⬇ 2,017 下载 · ❤ 350 点赞 · feature-extraction",
       "usage": "",
       "link": "https://huggingface.co/google/embeddinggemma-biomed",
       "source": "Hugging Face",
@@ -3351,6 +3365,94 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "特征提取"
+    },
+    {
+      "id": "hf-perplexity-ai/hydra-1-flash",
+      "name": "perplexity-ai/hydra-1-flash",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "safetensors",
+        "glm5_next",
+        "agents",
+        "multi-agent"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 2,152 下载 · ❤ 328 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-naklecha/caramel-2",
+      "name": "naklecha/caramel-2",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "text-to-speech",
+        "mlx",
+        "safetensors",
+        "text-to-speech",
+        "tts"
+      ],
+      "summary": "text-to-speech",
+      "description": "⬇ 8,044 下载 · ❤ 489 点赞 · text-to-speech",
+      "usage": "",
+      "link": "https://huggingface.co/naklecha/caramel-2",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本转语音"
+    },
+    {
+      "id": "hf-facebook/ActionMeshV2",
+      "name": "facebook/ActionMeshV2",
+      "category": "ai-video",
+      "tags": [
+        "Hugging Face",
+        "image-to-3d",
+        "safetensors",
+        "custom",
+        "video-to-4D",
+        "4d"
+      ],
+      "summary": "image-to-3d",
+      "description": "⬇ 1,635 下载 · ❤ 218 点赞 · image-to-3d",
+      "usage": "",
+      "link": "https://huggingface.co/facebook/ActionMeshV2",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像转 3D"
+    },
+    {
+      "id": "hf-Sandflow/dust-research-v1-9b",
+      "name": "Sandflow/dust-research-v1-9b",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "qwen3_5",
+        "image-text-to-text"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 4,499 下载 · ❤ 536 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
     },
     {
       "id": "hf-facebook/sam3",
@@ -3365,7 +3467,7 @@
         "feature-extraction"
       ],
       "summary": "mask-generation",
-      "description": "⬇ 1,015,502 下载 · ❤ 9,348 点赞 · mask-generation",
+      "description": "⬇ 1,015,502 下载 · ❤ 9,371 点赞 · mask-generation",
       "usage": "",
       "link": "https://huggingface.co/facebook/sam3",
       "source": "Hugging Face",
@@ -3375,26 +3477,26 @@
       "summary_zh": "掩模生成"
     },
     {
-      "id": "hf-AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "category": "ai-model",
+      "id": "hf-facebook/DeFormer",
+      "name": "facebook/DeFormer",
+      "category": "ai-other",
       "tags": [
         "Hugging Face",
-        "text-generation",
-        "gguf",
-        "atomic-chat",
-        "deepseek",
-        "deepseek41"
+        "audio-to-audio",
+        "music-source-separation",
+        "audio",
+        "audio-to-audio",
+        "en"
       ],
-      "summary": "text-generation",
-      "description": "⬇ 785,799 下载 · ❤ 825 点赞 · text-generation",
+      "summary": "audio-to-audio",
+      "description": "⬇ 0 下载 · ❤ 311 点赞 · audio-to-audio",
       "usage": "",
-      "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "link": "https://huggingface.co/facebook/DeFormer",
       "source": "Hugging Face",
-      "hotness": 5,
+      "hotness": 1,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "文本生成"
+      "summary_zh": "音频到音频"
     },
     {
       "id": "hf-LoyalAI/Pack-of-Pups",
@@ -3409,11 +3511,33 @@
         "moe"
       ],
       "summary": "text-generation",
-      "description": "⬇ 2,756 下载 · ❤ 281 点赞 · text-generation",
+      "description": "⬇ 2,756 下载 · ❤ 291 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/LoyalAI/Pack-of-Pups",
       "source": "Hugging Face",
       "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "name": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "gguf",
+        "atomic-chat",
+        "deepseek",
+        "deepseek41"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 785,799 下载 · ❤ 844 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "hotness": 5,
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "文本生成"
@@ -3431,31 +3555,9 @@
         "image-text-to-text"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 4,701 下载 · ❤ 480 点赞 · image-text-to-text",
+      "description": "⬇ 4,701 下载 · ❤ 491 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "deepseek_v41",
-        "text-generation"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 9,779 下载 · ❤ 853 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
       "source": "Hugging Face",
       "hotness": 3,
       "date": "2026-12-23",
@@ -3475,7 +3577,7 @@
         "image-feature-extraction"
       ],
       "summary": "image-feature-extraction",
-      "description": "⬇ 576,658 下载 · ❤ 3,816 点赞 · image-feature-extraction",
+      "description": "⬇ 576,658 下载 · ❤ 3,837 点赞 · image-feature-extraction",
       "usage": "",
       "link": "https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m",
       "source": "Hugging Face",
@@ -3485,48 +3587,26 @@
       "summary_zh": "图像特征提取"
     },
     {
-      "id": "hf-SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "gguf",
-        "llama-cpp",
-        "abliterated",
-        "uncensored"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 10,471,830 下载 · ❤ 1,773 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-facebook/DeFormer",
-      "name": "facebook/DeFormer",
+      "id": "hf-KingNish/Chotu-TTS-v0.3",
+      "name": "KingNish/Chotu-TTS-v0.3",
       "category": "ai-other",
       "tags": [
         "Hugging Face",
-        "audio-to-audio",
-        "music-source-separation",
-        "audio",
-        "audio-to-audio",
-        "en"
+        "text-to-speech",
+        "onnx",
+        "text-to-speech",
+        "tts",
+        "streaming"
       ],
-      "summary": "audio-to-audio",
-      "description": "⬇ 0 下载 · ❤ 284 点赞 · audio-to-audio",
+      "summary": "text-to-speech",
+      "description": "⬇ 2,557 下载 · ❤ 364 点赞 · text-to-speech",
       "usage": "",
-      "link": "https://huggingface.co/facebook/DeFormer",
+      "link": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
       "source": "Hugging Face",
-      "hotness": 1,
+      "hotness": 3,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "音频到音频"
+      "summary_zh": "文本转语音"
     },
     {
       "id": "hf-PrimeIntellect/INTELLECT-4",
@@ -3541,11 +3621,119 @@
         "prime-intellect"
       ],
       "summary": "text-generation",
-      "description": "⬇ 2,282 下载 · ❤ 216 点赞 · text-generation",
+      "description": "⬇ 2,282 下载 · ❤ 228 点赞 · text-generation",
       "usage": "",
       "link": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
       "source": "Hugging Face",
       "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-jesdga/Muse-Glimmer-1.5-Basalt",
+      "name": "jesdga/Muse-Glimmer-1.5-Basalt",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "basalt",
+        "museglimmer",
+        "dense",
+        "vision"
+      ],
+      "summary": "HF 热门模型 · 下载 221,827",
+      "description": "⬇ 221,827 下载 · ❤ 244 点赞 · 多模态",
+      "usage": "",
+      "link": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
+      "source": "Hugging Face",
+      "hotness": 4,
+      "date": "2026-12-23",
+      "sourceType": "auto"
+    },
+    {
+      "id": "hf-SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "name": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "gguf",
+        "llama-cpp",
+        "abliterated",
+        "uncensored"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 10,471,830 下载 · ❤ 1,799 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "name": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "deepseek_v41",
+        "text-generation"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 9,779 下载 · ❤ 869 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "name": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "gguf",
+        "gsq",
+        "rco",
+        "quantization"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 57,162 下载 · ❤ 149 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "hotness": 4,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 509,489 下载 · ❤ 7,957 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+      "source": "Hugging Face",
+      "hotness": 5,
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "文本生成"
@@ -3563,7 +3751,7 @@
         "image-text-to-text"
       ],
       "summary": "image-text-to-text",
-      "description": "⬇ 1,938,159 下载 · ❤ 635 点赞 · image-text-to-text",
+      "description": "⬇ 1,938,159 下载 · ❤ 654 点赞 · image-text-to-text",
       "usage": "",
       "link": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "source": "Hugging Face",
@@ -3571,202 +3759,6 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-jesdga/Muse-Glimmer-1.5-Basalt",
-      "name": "jesdga/Muse-Glimmer-1.5-Basalt",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "basalt",
-        "museglimmer",
-        "dense",
-        "vision"
-      ],
-      "summary": "HF 热门模型 · 下载 221,827",
-      "description": "⬇ 221,827 下载 · ❤ 227 点赞 · 多模态",
-      "usage": "",
-      "link": "https://huggingface.co/jesdga/Muse-Glimmer-1.5-Basalt",
-      "source": "Hugging Face",
-      "hotness": 4,
-      "date": "2026-12-23",
-      "sourceType": "auto"
-    },
-    {
-      "id": "hf-meta-llama/Meta-Llama-3-8B-Instruct",
-      "name": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "text-generation",
-        "transformers",
-        "safetensors",
-        "llama",
-        "text-generation"
-      ],
-      "summary": "text-generation",
-      "description": "⬇ 509,489 下载 · ❤ 7,929 点赞 · text-generation",
-      "usage": "",
-      "link": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本生成"
-    },
-    {
-      "id": "hf-thinkingmachines/Inkling-2-Mini",
-      "name": "thinkingmachines/Inkling-2-Mini",
-      "category": "ai-video",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "inkling2_loop",
-        "image-text-to-text"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 552,678 下载 · ❤ 4,804 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-fishaudio/realtime1-mini-thinker",
-      "name": "fishaudio/realtime1-mini-thinker",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "audio-text-to-text",
-        "safetensors",
-        "fish_omni",
-        "fish-audio",
-        "realtime"
-      ],
-      "summary": "audio-text-to-text",
-      "description": "⬇ 2,692 下载 · ❤ 551 点赞 · audio-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "音频文本转文本"
-    },
-    {
-      "id": "hf-nvidia/Qwen4-35B-A3B-NVFP4",
-      "name": "nvidia/Qwen4-35B-A3B-NVFP4",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "text-generation",
-        "Model Optimizer",
-        "safetensors",
-        "qwen4_moe",
-        "nvidia"
-      ],
-      "summary": "text-generation",
-      "description": "⬇ 15,328 下载 · ❤ 419 点赞 · text-generation",
-      "usage": "",
-      "link": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "文本生成"
-    },
-    {
-      "id": "hf-SteelmanLabs/Dexter-1-0.8B",
-      "name": "SteelmanLabs/Dexter-1-0.8B",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "robotics",
-        "safetensors",
-        "computer use",
-        "browser use",
-        "gui agents"
-      ],
-      "summary": "robotics",
-      "description": "⬇ 5,846 下载 · ❤ 786 点赞 · robotics",
-      "usage": "",
-      "link": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "机器人技术"
-    },
-    {
-      "id": "hf-OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
-      "name": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "muse_glimmer",
-        "image-text-to-text"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 4,589 下载 · ❤ 283 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
-      "source": "Hugging Face",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-baidu/Unlimited-SVG",
-      "name": "baidu/Unlimited-SVG",
-      "category": "ai-model",
-      "tags": [
-        "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "deepseek_vl_v2",
-        "feature-extraction"
-      ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 63,879 下载 · ❤ 3,618 点赞 · image-text-to-text",
-      "usage": "",
-      "link": "https://huggingface.co/baidu/Unlimited-SVG",
-      "source": "Hugging Face",
-      "hotness": 4,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
-    },
-    {
-      "id": "hf-pyannote/speaker-diarization-community-1",
-      "name": "pyannote/speaker-diarization-community-1",
-      "category": "ai-other",
-      "tags": [
-        "Hugging Face",
-        "automatic-speech-recognition",
-        "pyannote-audio",
-        "pyannote",
-        "pyannote-audio-pipeline",
-        "audio"
-      ],
-      "summary": "automatic-speech-recognition",
-      "description": "⬇ 4,960,444 下载 · ❤ 6,328 点赞 · automatic-speech-recognition",
-      "usage": "",
-      "link": "https://huggingface.co/pyannote/speaker-diarization-community-1",
-      "source": "Hugging Face",
-      "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto",
-      "summary_zh": "自动语音识别"
     },
     {
       "id": "hf-Zyphra/ZONOS3-Small",
@@ -3781,7 +3773,7 @@
         "zonos3_small"
       ],
       "summary": "any-to-any",
-      "description": "⬇ 1,126 下载 · ❤ 97 点赞 · any-to-any",
+      "description": "⬇ 1,126 下载 · ❤ 128 点赞 · any-to-any",
       "usage": "",
       "link": "https://huggingface.co/Zyphra/ZONOS3-Small",
       "source": "Hugging Face",
@@ -3789,6 +3781,94 @@
       "date": "2026-12-23",
       "sourceType": "auto",
       "summary_zh": "任意对任意"
+    },
+    {
+      "id": "hf-OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "name": "OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "muse_glimmer",
+        "image-text-to-text"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 4,589 下载 · ❤ 297 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/OpenUncensored/Muse-Glimmer-1.5-30B-Uncensored",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-thinkingmachines/Inkling-2-Mini",
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "category": "ai-video",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "inkling2_loop",
+        "image-text-to-text"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 552,678 下载 · ❤ 4,816 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-nvidia/Qwen4-35B-A3B-NVFP4",
+      "name": "nvidia/Qwen4-35B-A3B-NVFP4",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "text-generation",
+        "Model Optimizer",
+        "safetensors",
+        "qwen4_moe",
+        "nvidia"
+      ],
+      "summary": "text-generation",
+      "description": "⬇ 15,328 下载 · ❤ 437 点赞 · text-generation",
+      "usage": "",
+      "link": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本生成"
+    },
+    {
+      "id": "hf-pyannote/speaker-diarization-community-1",
+      "name": "pyannote/speaker-diarization-community-1",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "automatic-speech-recognition",
+        "pyannote-audio",
+        "pyannote",
+        "pyannote-audio-pipeline",
+        "audio"
+      ],
+      "summary": "automatic-speech-recognition",
+      "description": "⬇ 4,960,444 下载 · ❤ 6,356 点赞 · automatic-speech-recognition",
+      "usage": "",
+      "link": "https://huggingface.co/pyannote/speaker-diarization-community-1",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "自动语音识别"
     },
     {
       "id": "hf-kyutai/pocket-tts",
@@ -3802,7 +3882,7 @@
         "fr"
       ],
       "summary": "HF 热门模型 · 下载 1,381",
-      "description": "⬇ 1,381 下载 · ❤ 2,829 点赞 · 多模态",
+      "description": "⬇ 1,381 下载 · ❤ 2,874 点赞 · 多模态",
       "usage": "",
       "link": "https://huggingface.co/kyutai/pocket-tts",
       "source": "Hugging Face",
@@ -3811,68 +3891,92 @@
       "sourceType": "auto"
     },
     {
-      "id": "hf-MiniMaxAI/MiniMax-H3",
-      "name": "MiniMaxAI/MiniMax-H3",
-      "category": "ai-video",
+      "id": "hf-TelegramMessenger/TinyASR",
+      "name": "TelegramMessenger/TinyASR",
+      "category": "ai-other",
       "tags": [
         "Hugging Face",
-        "image-text-to-video",
-        "minimax-h3",
-        "diffusers",
+        "automatic-speech-recognition",
+        "tinyasr",
         "safetensors",
-        "text-to-video"
+        "asr",
+        "automatic-speech-recognition"
       ],
-      "summary": "image-text-to-video",
-      "description": "⬇ 6,926,333 下载 · ❤ 7,660 点赞 · image-text-to-video",
+      "summary": "automatic-speech-recognition",
+      "description": "⬇ 0 下载 · ❤ 112 点赞 · automatic-speech-recognition",
       "usage": "",
-      "link": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "link": "https://huggingface.co/TelegramMessenger/TinyASR",
       "source": "Hugging Face",
-      "hotness": 5,
+      "hotness": 1,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "图片文本转视频"
+      "summary_zh": "自动语音识别"
     },
     {
-      "id": "hf-ukisai/Swift-Qwen4-35B-A3B",
-      "name": "ukisai/Swift-Qwen4-35B-A3B",
+      "id": "hf-nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "name": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "category": "ai-model",
       "tags": [
         "Hugging Face",
-        "image-text-to-text",
-        "transformers",
-        "safetensors",
-        "qwen4_moe",
-        "image-text-to-text"
+        "text-generation",
+        "llama.cpp",
+        "gguf",
+        "nvidia",
+        "nemotron-labs"
       ],
-      "summary": "image-text-to-text",
-      "description": "⬇ 9,793 下载 · ❤ 892 点赞 · image-text-to-text",
+      "summary": "text-generation",
+      "description": "⬇ 3,037 下载 · ❤ 116 点赞 · text-generation",
       "usage": "",
-      "link": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "source": "Hugging Face",
       "hotness": 3,
       "date": "2026-12-23",
       "sourceType": "auto",
-      "summary_zh": "图像-文本-文本"
+      "summary_zh": "文本生成"
     },
     {
-      "id": "hf-jesdga/Qwen4-35B-A3B-Basalt",
-      "name": "jesdga/Qwen4-35B-A3B-Basalt",
+      "id": "hf-fishaudio/realtime1-mini-thinker",
+      "name": "fishaudio/realtime1-mini-thinker",
       "category": "ai-model",
       "tags": [
         "Hugging Face",
-        "basalt",
-        "qwen4",
-        "moe",
-        "base_model:Qwen/Qwen4-35B-A3B"
+        "audio-text-to-text",
+        "safetensors",
+        "fish_omni",
+        "fish-audio",
+        "realtime"
       ],
-      "summary": "HF 热门模型 · 下载 5,376,081",
-      "description": "⬇ 5,376,081 下载 · ❤ 1,144 点赞 · 多模态",
+      "summary": "audio-text-to-text",
+      "description": "⬇ 2,692 下载 · ❤ 567 点赞 · audio-text-to-text",
       "usage": "",
-      "link": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "link": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
       "source": "Hugging Face",
-      "hotness": 5,
+      "hotness": 3,
       "date": "2026-12-23",
-      "sourceType": "auto"
+      "sourceType": "auto",
+      "summary_zh": "音频文本转文本"
+    },
+    {
+      "id": "hf-neuphonic/neutts-mini-1",
+      "name": "neuphonic/neutts-mini-1",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "text-to-speech",
+        "gguf",
+        "speech",
+        "multilingual",
+        "voice-cloning"
+      ],
+      "summary": "text-to-speech",
+      "description": "⬇ 1,418 下载 · ❤ 116 点赞 · text-to-speech",
+      "usage": "",
+      "link": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "文本转语音"
     },
     {
       "id": "hf-space-OpenEvals/local-llm-leaderboard",
@@ -3883,8 +3987,8 @@
         "static",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 517",
-      "description": "❤ 517 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 698",
+      "description": "❤ 698 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
       "source": "Hugging Face Spaces",
@@ -3902,12 +4006,12 @@
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 200",
-      "description": "❤ 200 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 222",
+      "description": "❤ 222 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
       "source": "Hugging Face Spaces",
-      "hotness": 3,
+      "hotness": 4,
       "date": "2026-12-23",
       "sourceType": "auto"
     },
@@ -3921,8 +4025,8 @@
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 1,499",
-      "description": "❤ 1,499 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 1,503",
+      "description": "❤ 1,503 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
       "source": "Hugging Face Spaces",
@@ -3940,8 +4044,8 @@
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 146",
-      "description": "❤ 146 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 155",
+      "description": "❤ 155 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/Poij3012/Myspace",
       "source": "Hugging Face Spaces",
@@ -3959,8 +4063,8 @@
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 82",
-      "description": "❤ 82 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 83",
+      "description": "❤ 83 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental",
       "source": "Hugging Face Spaces",
@@ -3977,10 +4081,29 @@
         "gradio",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 554",
-      "description": "❤ 554 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 549",
+      "description": "❤ 549 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein",
+      "source": "Hugging Face Spaces",
+      "hotness": 4,
+      "date": "2026-12-23",
+      "sourceType": "auto"
+    },
+    {
+      "id": "hf-space-Daankular/qwen-image-2.1-uncensored-aio-loras",
+      "name": "qwen-image-2.1-uncensored-aio-loras",
+      "category": "ai-model",
+      "tags": [
+        "HF Spaces",
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "summary": "HF 在线 Demo · ❤ 438",
+      "description": "❤ 438 点赞 · 在线Demo · 近7天热门",
+      "usage": "",
+      "link": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
       "source": "Hugging Face Spaces",
       "hotness": 4,
       "date": "2026-12-23",
@@ -3996,31 +4119,12 @@
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 4,064",
-      "description": "❤ 4,064 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 4,057",
+      "description": "❤ 4,057 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
       "source": "Hugging Face Spaces",
       "hotness": 5,
-      "date": "2026-12-23",
-      "sourceType": "auto"
-    },
-    {
-      "id": "hf-space-Daankular/qwen-image-2.1-uncensored-aio-loras",
-      "name": "qwen-image-2.1-uncensored-aio-loras",
-      "category": "ai-model",
-      "tags": [
-        "HF Spaces",
-        "gradio",
-        "mcp-server",
-        "region:us"
-      ],
-      "summary": "HF 在线 Demo · ❤ 434",
-      "description": "❤ 434 点赞 · 在线Demo · 近7天热门",
-      "usage": "",
-      "link": "https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras",
-      "source": "Hugging Face Spaces",
-      "hotness": 4,
       "date": "2026-12-23",
       "sourceType": "auto"
     },
@@ -4033,29 +4137,10 @@
         "static",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 53",
-      "description": "❤ 53 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 54",
+      "description": "❤ 54 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/KingNish/Chotu-TTS",
-      "source": "Hugging Face Spaces",
-      "hotness": 3,
-      "date": "2026-12-23",
-      "sourceType": "auto"
-    },
-    {
-      "id": "hf-space-Roh29/qwen-image-21-uncensored",
-      "name": "qwen-image-21-uncensored",
-      "category": "ai-model",
-      "tags": [
-        "HF Spaces",
-        "gradio",
-        "mcp-server",
-        "region:us"
-      ],
-      "summary": "HF 在线 Demo · ❤ 52",
-      "description": "❤ 52 点赞 · 在线Demo · 近7天热门",
-      "usage": "",
-      "link": "https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored",
       "source": "Hugging Face Spaces",
       "hotness": 3,
       "date": "2026-12-23",
@@ -4070,8 +4155,8 @@
         "gradio",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 30",
-      "description": "❤ 30 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 35",
+      "description": "❤ 35 点赞 · 在线Demo · 近7天热门",
       "usage": "",
       "link": "https://huggingface.co/spaces/Avinohera/qwen-image-2.2",
       "source": "Hugging Face Spaces",
@@ -4080,19 +4165,19 @@
       "sourceType": "auto"
     },
     {
-      "id": "hf-space-KSYJA/Ksyjawan-2.2-REF",
-      "name": "Ksyjawan-2.2-REF",
-      "category": "ai-tool",
+      "id": "hf-space-Roh29/qwen-image-21-uncensored",
+      "name": "qwen-image-21-uncensored",
+      "category": "ai-model",
       "tags": [
         "HF Spaces",
         "gradio",
         "mcp-server",
         "region:us"
       ],
-      "summary": "HF 在线 Demo · ❤ 70",
-      "description": "❤ 70 点赞 · 在线Demo · 近7天热门",
+      "summary": "HF 在线 Demo · ❤ 54",
+      "description": "❤ 54 点赞 · 在线Demo · 近7天热门",
       "usage": "",
-      "link": "https://huggingface.co/spaces/KSYJA/Ksyjawan-2.2-REF",
+      "link": "https://huggingface.co/spaces/Roh29/qwen-image-21-uncensored",
       "source": "Hugging Face Spaces",
       "hotness": 3,
       "date": "2026-12-23",
@@ -4320,6 +4405,23 @@
       "sourceType": "auto"
     },
     {
+      "id": "cn-4f3d1b468500b4d3",
+      "name": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "category": "ai-other",
+      "tags": [
+        "量子位",
+        "中文AI"
+      ],
+      "summary": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "description": "从数据基座到统一训练，让具身模型更快跑起来",
+      "usage": "",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "source": "量子位",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto"
+    },
+    {
       "id": "cn-06683750315779c6",
       "name": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
       "category": "ai-other",
@@ -4385,23 +4487,6 @@
       "source": "量子位",
       "hotness": 3,
       "date": "2026-12-23",
-      "sourceType": "auto"
-    },
-    {
-      "id": "cn-32f097ffb203a334",
-      "name": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "category": "ai-other",
-      "tags": [
-        "量子位",
-        "中文AI"
-      ],
-      "summary": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "description": "允悲！",
-      "usage": "",
-      "link": "https://www.qbitai.com/2026/12/518871.html",
-      "source": "量子位",
-      "hotness": 3,
-      "date": "2026-12-22",
       "sourceType": "auto"
     },
     {
@@ -4723,6 +4808,269 @@
       "date": "2026-12-22",
       "sourceType": "auto",
       "summary_zh": "没有全球谨慎捷径的证据基础"
+    },
+    {
+      "id": "hn-51012902",
+      "name": "My challenge to everyone making TLA+ model checkers",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "My challenge to everyone making TLA+ model checkers",
+      "description": "HN 热度 120 分 · 15 条评论",
+      "usage": "",
+      "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "我对每个制作 TLA+ 模型检查器的人提出的挑战"
+    },
+    {
+      "id": "hn-51018567",
+      "name": "JP Morgan AI Tracker report [pdf]",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "JP Morgan AI Tracker report [pdf]",
+      "description": "HN 热度 38 分 · 10 条评论",
+      "usage": "",
+      "link": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "摩根大通人工智能追踪报告 [pdf]"
+    },
+    {
+      "id": "hn-51010557",
+      "name": "Anthropic is speedrunning the \"trust\" problem",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Anthropic is speedrunning the \"trust\" problem",
+      "description": "HN 热度 328 分 · 173 条评论",
+      "usage": "",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "source": "Hacker News",
+      "hotness": 3,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "人择正在加速解决“信任”问题"
+    },
+    {
+      "id": "hn-51015090",
+      "name": "An update on OpenAI's approach to safety cases",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "An update on OpenAI's approach to safety cases",
+      "description": "HN 热度 74 分 · 25 条评论",
+      "usage": "",
+      "link": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "OpenAI 安全案例方法的更新"
+    },
+    {
+      "id": "hn-51011848",
+      "name": "I do not consent to be governed by AI corporations",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "I do not consent to be governed by AI corporations",
+      "description": "HN 热度 456 分 · 227 条评论",
+      "usage": "",
+      "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "我不同意接受人工智能公司的管辖"
+    },
+    {
+      "id": "hn-51009951",
+      "name": "Claude Opus 5.6 requires data retention by default",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Claude Opus 5.6 requires data retention by default",
+      "description": "HN 热度 653 分 · 275 条评论",
+      "usage": "",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "Hacker News",
+      "hotness": 5,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "Claude Opus 5.6 默认要求保留数据"
+    },
+    {
+      "id": "hn-51013783",
+      "name": "Making AI represent knowledge more accurately using less space",
+      "category": "ai-other",
+      "tags": [
+        "Hacker News"
+      ],
+      "summary": "Making AI represent knowledge more accurately using less space",
+      "description": "HN 热度 65 分 · 14 条评论",
+      "usage": "",
+      "link": "https://arxiv.org/abs/2612.32595",
+      "source": "Hacker News",
+      "hotness": 1,
+      "date": "2026-12-22",
+      "sourceType": "auto",
+      "summary_zh": "让人工智能用更少的空间更准确地表达知识"
+    },
+    {
+      "id": "hf-SteelmanLabs/Dexter-1-0.8B",
+      "name": "SteelmanLabs/Dexter-1-0.8B",
+      "category": "ai-other",
+      "tags": [
+        "Hugging Face",
+        "robotics",
+        "safetensors",
+        "computer use",
+        "browser use",
+        "gui agents"
+      ],
+      "summary": "robotics",
+      "description": "⬇ 5,846 下载 · ❤ 786 点赞 · robotics",
+      "usage": "",
+      "link": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "机器人技术"
+    },
+    {
+      "id": "hf-baidu/Unlimited-SVG",
+      "name": "baidu/Unlimited-SVG",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "deepseek_vl_v2",
+        "feature-extraction"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 63,879 下载 · ❤ 3,618 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/baidu/Unlimited-SVG",
+      "source": "Hugging Face",
+      "hotness": 4,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-MiniMaxAI/MiniMax-H3",
+      "name": "MiniMaxAI/MiniMax-H3",
+      "category": "ai-video",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-video",
+        "minimax-h3",
+        "diffusers",
+        "safetensors",
+        "text-to-video"
+      ],
+      "summary": "image-text-to-video",
+      "description": "⬇ 6,926,333 下载 · ❤ 7,660 点赞 · image-text-to-video",
+      "usage": "",
+      "link": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图片文本转视频"
+    },
+    {
+      "id": "hf-ukisai/Swift-Qwen4-35B-A3B",
+      "name": "ukisai/Swift-Qwen4-35B-A3B",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "image-text-to-text",
+        "transformers",
+        "safetensors",
+        "qwen4_moe",
+        "image-text-to-text"
+      ],
+      "summary": "image-text-to-text",
+      "description": "⬇ 9,793 下载 · ❤ 892 点赞 · image-text-to-text",
+      "usage": "",
+      "link": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "source": "Hugging Face",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto",
+      "summary_zh": "图像-文本-文本"
+    },
+    {
+      "id": "hf-jesdga/Qwen4-35B-A3B-Basalt",
+      "name": "jesdga/Qwen4-35B-A3B-Basalt",
+      "category": "ai-model",
+      "tags": [
+        "Hugging Face",
+        "basalt",
+        "qwen4",
+        "moe",
+        "base_model:Qwen/Qwen4-35B-A3B"
+      ],
+      "summary": "HF 热门模型 · 下载 5,376,081",
+      "description": "⬇ 5,376,081 下载 · ❤ 1,144 点赞 · 多模态",
+      "usage": "",
+      "link": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "source": "Hugging Face",
+      "hotness": 5,
+      "date": "2026-12-23",
+      "sourceType": "auto"
+    },
+    {
+      "id": "hf-space-KSYJA/Ksyjawan-2.2-REF",
+      "name": "Ksyjawan-2.2-REF",
+      "category": "ai-tool",
+      "tags": [
+        "HF Spaces",
+        "gradio",
+        "mcp-server",
+        "region:us"
+      ],
+      "summary": "HF 在线 Demo · ❤ 70",
+      "description": "❤ 70 点赞 · 在线Demo · 近7天热门",
+      "usage": "",
+      "link": "https://huggingface.co/spaces/KSYJA/Ksyjawan-2.2-REF",
+      "source": "Hugging Face Spaces",
+      "hotness": 3,
+      "date": "2026-12-23",
+      "sourceType": "auto"
+    },
+    {
+      "id": "cn-32f097ffb203a334",
+      "name": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "category": "ai-other",
+      "tags": [
+        "量子位",
+        "中文AI"
+      ],
+      "summary": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "description": "允悲！",
+      "usage": "",
+      "link": "https://www.qbitai.com/2026/12/518871.html",
+      "source": "量子位",
+      "hotness": 3,
+      "date": "2026-12-22",
+      "sourceType": "auto"
     },
     {
       "id": "hn-51017485",
