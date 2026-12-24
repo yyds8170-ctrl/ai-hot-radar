@@ -5,184 +5,31 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:30:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:38:22 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
     <item>
-      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
-      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
-      <guid isPermaLink="false">hn-51026332</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Show HN：跟踪 HN 对 AI 实验室及其模型的情绪</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Tell HN: OpenAI is nerfing their models too, even with Daybreak</title>
-      <link>https://news.ycombinator.com/item?id=51027707</link>
-      <guid isPermaLink="false">hn-51027707</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>告诉 HN：OpenAI 也在削弱他们的模型，即使有了 Daybreak</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
-      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
-      <guid isPermaLink="false">hn-51028083</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>AI 代理沙箱的 Firecracker 与 GVisor</description>
-      <category>ai-tool</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="false">hn-51022963</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Inference engineering for decision models</title>
-      <link>https://www.baseten.co/blog/inference-engineering-for-decision-models/</link>
-      <guid isPermaLink="false">hn-51025904</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>决策模型的推理工程</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Anthropic&apos;s &quot;shadow company&quot; of AI agents</title>
-      <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
-      <guid isPermaLink="false">hn-51028795</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic 的 AI 代理“影子公司”</description>
-      <category>ai-tool</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Ask HN: What is your experience with DeepSeek harness?</title>
-      <link>https://news.ycombinator.com/item?id=51021542</link>
-      <guid isPermaLink="false">hn-51021542</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>询问 HN：您对 DeepSeek 安全带有何体验？</description>
+      <title>nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</title>
+      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</link>
+      <guid isPermaLink="false">hf-nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
       <category>ai-model</category>
-      <author>Hacker News</author>
+      <author>Hugging Face</author>
     </item>
     <item>
-      <title>Independent Assessment of Anthropic’s Agent Control and Monitoring Systems</title>
-      <link>https://metr.org/blog/2026-12-22-anthropic-control-assessment/</link>
-      <guid isPermaLink="false">hn-51019266</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic 代理控制和监控系统的独立评估</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Anthropic removed criticism of the company from Claude&apos;s pretraining data [pdf]</title>
-      <link>https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149</link>
-      <guid isPermaLink="false">hn-51023360</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic 从 Claude 的预训练数据中删除了对该公司的批评 [pdf]</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Targeted model compression leads to compute multipliers</title>
-      <link>https://www.doubleai.com/research/compression-and-mechanistic-intervention</link>
-      <guid isPermaLink="false">hn-51019239</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>有针对性的模型压缩可带来计算乘数</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Making sense of Anthropic&apos;s crypto dump</title>
-      <link>https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/</link>
-      <guid isPermaLink="false">hn-51022452</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>理解 Anthropic 的加密转储</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>The great AI freakout is coming</title>
-      <link>https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/</link>
-      <guid isPermaLink="false">hn-51022760</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>人工智能大爆发即将来临</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</title>
-      <link>https://news.ycombinator.com/item?id=51020354</link>
-      <guid isPermaLink="false">hn-51020354</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>问 HN：“人工智能安全与护栏”最终会导致我们走向反乌托邦吗？</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>What Claude 3D Builds produces</title>
-      <link>https://compilecad.com/claude-3d-builds</link>
-      <guid isPermaLink="false">hn-51023248</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Claude 3D Builds 生产什么</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Cloudflare&apos;s Responsible AI page stops saying they don&apos;t train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid isPermaLink="false">hn-51016411</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Cloudflare 的 Responsible AI 页面不再表示他们不会根据您的数据培训法学硕士</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Nobody should pay for cybersecurity models from frontier labs</title>
-      <link>https://zeroquarry.com/research/nobody-should-pay-for-cybersecurity-models-from-frontier-labs/</link>
-      <guid isPermaLink="false">hn-51021058</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>没有人应该为前沿实验室的网络安全模型付费</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Tell HN: Claude is stopping my everything</title>
-      <link>https://news.ycombinator.com/item?id=51019938</link>
-      <guid isPermaLink="false">hn-51019938</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>告诉 HN：克劳德正在停止我的一切</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Tell HN: Anthropic doesn&apos;t need you forever</title>
-      <link>https://news.ycombinator.com/item?id=51025030</link>
-      <guid isPermaLink="false">hn-51025030</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>告诉 HN：人类并不永远需要你</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
-    </item>
-    <item>
-      <title>Is the booming of 2nd hand GPU market a sign that AI demand is stalling?</title>
-      <link>https://gpumart.com/listings</link>
-      <guid isPermaLink="false">hn-51027798</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2手GPU市场蓬勃发展是否是AI需求停滞的迹象？</description>
-      <category>ai-other</category>
-      <author>Hacker News</author>
+      <title>obra/superpowers</title>
+      <link>https://github.com/obra/superpowers</link>
+      <guid isPermaLink="false">gh-obra/superpowers</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>有效的代理技能框架和软件开发方法。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
     </item>
     <item>
       <title>NousResearch/hermes-agent</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <guid isPermaLink="false">gh-NousResearch/hermes-agent</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>与您共同成长的代理商</description>
       <category>ai-tool</category>
       <author>GitHub</author>
@@ -191,25 +38,16 @@
       <title>n8n-io/n8n</title>
       <link>https://github.com/n8n-io/n8n</link>
       <guid isPermaLink="false">gh-n8n-io/n8n</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。</description>
       <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>avelino/awesome-go</title>
-      <link>https://github.com/avelino/awesome-go</link>
-      <guid isPermaLink="false">gh-avelino/awesome-go</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>精选的精彩 Go 框架、库和软件列表</description>
-      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
       <title>msitarzewski/agency-agents</title>
       <link>https://github.com/msitarzewski/agency-agents</link>
       <guid isPermaLink="false">gh-msitarzewski/agency-agents</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>触手可及的完整人工智能机构 - 从前端向导到 Reddit 社区忍者，从奇思妙想的注入者到现实检查者。每个代理都是一位具有个性、流程和经过验证的可交付成果的专业专家。</description>
       <category>ai-other</category>
       <author>GitHub</author>
@@ -218,7 +56,7 @@
       <title>langgenius/dify</title>
       <link>https://github.com/langgenius/dify</link>
       <guid isPermaLink="false">gh-langgenius/dify</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>在一个协作工作空间上构建 Agentic 工作流程、RAG 管道，并提供丰富的 AI 模型和工具支持。在云、VPC 或自托管上部署，因此团队无需重建堆栈即可从原型转向生产。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
@@ -227,7 +65,7 @@
       <title>langflow-ai/langflow</title>
       <link>https://github.com/langflow-ai/langflow</link>
       <guid isPermaLink="false">gh-langflow-ai/langflow</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>Langflow 是一个强大的工具，用于构建和部署人工智能驱动的代理和工作流程。</description>
       <category>ai-other</category>
       <author>GitHub</author>
@@ -236,7 +74,7 @@
       <title>Comfy-Org/ComfyUI</title>
       <link>https://github.com/Comfy-Org/ComfyUI</link>
       <guid isPermaLink="false">gh-Comfy-Org/ComfyUI</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>最强大的模块化扩散模型 GUI、API 和带有图形/节点接口的后端。世界上最快的本地推理引擎。</description>
       <category>ai-image</category>
       <author>GitHub</author>
@@ -245,25 +83,16 @@
       <title>Shubhamsaboo/awesome-llm-apps</title>
       <link>https://github.com/Shubhamsaboo/awesome-llm-apps</link>
       <guid isPermaLink="false">gh-Shubhamsaboo/awesome-llm-apps</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>100 多个 AI 代理、代理技能和 RAG 应用程序 - 免费且开源。</description>
       <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>excalidraw/excalidraw</title>
-      <link>https://github.com/excalidraw/excalidraw</link>
-      <guid isPermaLink="false">gh-excalidraw/excalidraw</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>用于绘制手绘图的虚拟白板</description>
-      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
       <title>Leonxlnx/taste-skill</title>
       <link>https://github.com/Leonxlnx/taste-skill</link>
       <guid isPermaLink="false">gh-Leonxlnx/taste-skill</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>赋予编码代理品味的代理技能：艺术指导、参考图像和浏览器检查，而不是通用的 AI 页面</description>
       <category>ai-tool</category>
       <author>GitHub</author>
@@ -272,26 +101,8 @@
       <title>pbakaus/impeccable</title>
       <link>https://github.com/pbakaus/impeccable</link>
       <guid isPermaLink="false">gh-pbakaus/impeccable</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>earendil-works/pi</title>
-      <link>https://github.com/earendil-works/pi</link>
-      <guid isPermaLink="false">gh-earendil-works/pi</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>addyosmani/agent-skills</title>
-      <link>https://github.com/addyosmani/agent-skills</link>
-      <guid isPermaLink="false">gh-addyosmani/agent-skills</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>AI 编码代理的生产级工程技能。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -299,25 +110,16 @@
       <title>thedotmack/claude-mem</title>
       <link>https://github.com/thedotmack/claude-mem</link>
       <guid isPermaLink="false">gh-thedotmack/claude-mem</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>每个座席跨会话的持久上下文 – 捕获座席在会话期间所做的所有操作，使用 AI 对其进行压缩，并将相关上下文注入到未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等</description>
       <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>jaywcjlove/awesome-mac</title>
-      <link>https://github.com/jaywcjlove/awesome-mac</link>
-      <guid isPermaLink="false">gh-jaywcjlove/awesome-mac</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description> 本项目致力于收集优质 macOS 软件，并按不同类别进行系统整理，方便查找和使用。</description>
-      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
       <title>nexu-io/open-design</title>
       <link>https://github.com/nexu-io/open-design</link>
       <guid isPermaLink="false">gh-nexu-io/open-design</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>第一个协作式人工智能设计代理工作区。本地优先和开源。与您的团队和 AI 代理一起创建动作、原型、网站、应用程序、仪表板、演示文稿、图像和视频。在一个工作区中共享工作、交换反馈并进行迭代。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
@@ -326,71 +128,35 @@
       <title>heygen-com/hyperframes</title>
       <link>https://github.com/heygen-com/hyperframes</link>
       <guid isPermaLink="false">gh-heygen-com/hyperframes</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
-      <title>D4Vinci/Scrapling</title>
-      <link>https://github.com/D4Vinci/Scrapling</link>
-      <guid isPermaLink="false">gh-D4Vinci/Scrapling</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>🕷️ 最好的网页抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ 并按照此处获取日常提示和技巧：https://x.com/Scrapling_dev</description>
+      <title>google-gemini/gemini-cli</title>
+      <link>https://github.com/google-gemini/gemini-cli</link>
+      <guid isPermaLink="false">gh-google-gemini/gemini-cli</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>一款开源 AI 代理，可将 Gemini 的强大功能直接带入您的终端。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
-      <title>Ebony-Vinyl/dsh-our-free-model</title>
-      <link>https://github.com/Ebony-Vinyl/dsh-our-free-model</link>
-      <guid isPermaLink="false">gh-Ebony-Vinyl/dsh-our-free-model</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择</description>
-      <category>ai-model</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>punkpeye/awesome-mcp-servers</title>
-      <link>https://github.com/punkpeye/awesome-mcp-servers</link>
-      <guid isPermaLink="false">gh-punkpeye/awesome-mcp-servers</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>MCP 服务器的集合。</description>
+      <title>OpenMontageInc/OpenMontage</title>
+      <link>https://github.com/OpenMontageInc/OpenMontage</link>
+      <guid isPermaLink="false">gh-OpenMontageInc/OpenMontage</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>世界上第一个开源的代理视频制作系统。 12 条生产管道、100 多种工具、700 多种代理技能和生产知识文件。将您的人工智能编码助手变成一个完整的视频制作工作室。</description>
       <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>koala73/worldmonitor</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <guid isPermaLink="false">gh-koala73/worldmonitor</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>实时全球情报仪表板。在统一的态势感知界面中进行人工智能驱动的新闻聚合、地缘政治监控和基础设施跟踪</description>
-      <category>ai-model</category>
       <author>GitHub</author>
     </item>
     <item>
       <title>career-ops-hq/career-ops</title>
       <link>https://github.com/career-ops-hq/career-ops</link>
       <guid isPermaLink="false">gh-career-ops-hq/career-ops</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>开源人工智能求职代理和求职者：扫描求职板，在申请前根据您的简历对每份工作打分 1-5 分，定制适合 ATS 的简历和求职信，进行面试准备和工作申请跟踪器。它可以帮助您填写每份申请表；您按“提交”。在 AI 编码 CLI（Claude Code、Codex、OpenCode 等）中本地运行。</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>unclecode/crawl4ai</title>
-      <link>https://github.com/unclecode/crawl4ai</link>
-      <guid isPermaLink="false">gh-unclecode/crawl4ai</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>官方 Crawl4AI Cloud：用于 AI 代理的托管网络抓取、提取和搜索 API。免费 API 密钥，每月 1,000 个积分，无需卡。完全开源：这个存储库是为其提供支持的 Apache-2.0 爬虫，您可以自行托管它。</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>mvanhorn/last30days-skill</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <guid isPermaLink="false">gh-mvanhorn/last30days-skill</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>排名第一的代理社交搜索引擎。 AI 代理技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -398,7 +164,7 @@
       <title>storytold/photocraft</title>
       <link>https://github.com/storytold/photocraft</link>
       <guid isPermaLink="false">gh-storytold/photocraft</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>PhotoCraft：一款用纯 Rust 从头开始​​编写的开源照片编辑器</description>
       <category>ai-image</category>
       <author>GitHub</author>
@@ -407,17 +173,8 @@
       <title>opendatalab/MinerU</title>
       <link>https://github.com/opendatalab/MinerU</link>
       <guid isPermaLink="false">gh-opendatalab/MinerU</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。</description>
-      <category>ai-tool</category>
-      <author>GitHub</author>
-    </item>
-    <item>
-      <title>ruvnet/ruflo</title>
-      <link>https://github.com/ruvnet/ruflo</link>
-      <guid isPermaLink="false">gh-ruvnet/ruflo</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>🌊 原始特工安全带。部署智能多人群体、协调自主工作流程并构建对话式人工智能系统。具有自适应记忆、自学习智能、联邦、矢量 RAG 集成以及原生 Claude Code / Codex / Hermes 等集成功能</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -425,7 +182,7 @@
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <guid isPermaLink="false">gh-unslothai/unsloth</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen3.8、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。</description>
       <category>ai-image</category>
       <author>GitHub</author>
@@ -434,28 +191,271 @@
       <title>headroomlabs-ai/headroom</title>
       <link>https://github.com/headroomlabs-ai/headroom</link>
       <guid isPermaLink="false">gh-headroomlabs-ai/headroom</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>在工具输出、日志、文件和 RAG 块到达 LLM 之前对其进行压缩。编码代理的标记减少了 20%，JSON 的标记减少了 60-95%，答案相同。库、代理、MCP 服务器。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
-      <title>upstash/context7</title>
-      <link>https://github.com/upstash/context7</link>
-      <guid isPermaLink="false">gh-upstash/context7</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Context7 Platform——人工智能代理的最新文档</description>
+      <title>crewAIInc/crewAI</title>
+      <link>https://github.com/crewAIInc/crewAI</link>
+      <guid isPermaLink="false">gh-crewAIInc/crewAI</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>用于编排角色扮演、自主人工智能代理的框架。通过促进协作智能，CrewAI 使代理能够无缝协作，处理复杂的任务。</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
     <item>
-      <title>ChromeDevTools/chrome-devtools-mcp</title>
-      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
-      <guid isPermaLink="false">gh-ChromeDevTools/chrome-devtools-mcp</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>用于编码代理的 Chrome DevTools</description>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <guid isPermaLink="false">gh-alibaba/open-code-review</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>安全、快速、高效，经过阿里巴巴规模的实战考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE，线程安全，XSS，SQL注入），兼容OpenAI和Anthropic。</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>aaif-goose/goose</title>
+      <link>https://github.com/aaif-goose/goose</link>
+      <guid isPermaLink="false">gh-aaif-goose/goose</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>开源、可扩展的 AI 代理，超越代码建议 - 使用任何 LLM 安装、执行、编辑和测试</description>
       <category>ai-tool</category>
       <author>GitHub</author>
+    </item>
+    <item>
+      <title>mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+      <link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link>
+      <guid isPermaLink="false">hf-mistralai/NemoChonk-Nano-95B-A7B-Preview</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>meta-models/Muse-Glimmer-1.5-30B</title>
+      <link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link>
+      <guid isPermaLink="false">hf-meta-models/Muse-Glimmer-1.5-30B</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="false">hf-deepseek-ai/DeepSeek-V4.1-Flash-1214</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>Qwen/Qwen4-35B-A3B</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">hf-Qwen/Qwen4-35B-A3B</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
+      <link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link>
+      <guid isPermaLink="false">hf-nvidia/Nemotron-Labs-Cascade-3-30B-A3B</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-tool</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
+      <guid isPermaLink="false">hf-mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>unsloth/Muse-Glimmer-1.5-30B-GGUF</title>
+      <link>https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Muse-Glimmer-1.5-30B-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>apple/FLiTo</title>
+      <link>https://huggingface.co/apple/FLiTo</link>
+      <guid isPermaLink="false">hf-apple/FLiTo</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像转 3D</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>zai-org/GLM-5.4</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid isPermaLink="false">hf-zai-org/GLM-5.4</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
+      <link>https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</link>
+      <guid isPermaLink="false">hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>Lightricks/LTX-2.5</title>
+      <link>https://huggingface.co/Lightricks/LTX-2.5</link>
+      <guid isPermaLink="false">hf-Lightricks/LTX-2.5</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像到视频</description>
+      <category>ai-video</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>LoyalAI/loyal-6gb</title>
+      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
+      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
+      <link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link>
+      <guid isPermaLink="false">hf-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
+      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</title>
+      <link>https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HF 热门模型 · 下载 2,878,471</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>GeneralReasoning/Relic-Y2K-20B-Chat</title>
+      <link>https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat</link>
+      <guid isPermaLink="false">hf-GeneralReasoning/Relic-Y2K-20B-Chat</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</title>
+      <link>https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</link>
+      <guid isPermaLink="false">hf-ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>meta-models/Muse-Glimmer-1.5-30B-GGUF</title>
+      <link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF</link>
+      <guid isPermaLink="false">hf-meta-models/Muse-Glimmer-1.5-30B-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ACE-Music/ACE-Music-V1-Flash</title>
+      <link>https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="false">hf-ACE-Music/ACE-Music-V1-Flash</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本转音频</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</title>
+      <link>https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</link>
+      <guid isPermaLink="false">hf-ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>jesdga/Mistral-5-Nano-Basalt</title>
+      <link>https://huggingface.co/jesdga/Mistral-5-Nano-Basalt</link>
+      <guid isPermaLink="false">hf-jesdga/Mistral-5-Nano-Basalt</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>HF 热门模型 · 下载 800,162</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>DataifyResearch/Minimax-h3_Singularity_V3</title>
+      <link>https://huggingface.co/DataifyResearch/Minimax-h3_Singularity_V3</link>
+      <guid isPermaLink="false">hf-DataifyResearch/Minimax-h3_Singularity_V3</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像到视频</description>
+      <category>ai-video</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>HuggingFaceSwarms/SmolSwarm-9B</title>
+      <link>https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B</link>
+      <guid isPermaLink="false">hf-HuggingFaceSwarms/SmolSwarm-9B</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>文本生成</description>
+      <category>ai-model</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>ideogram-ai/Ideogram-4.6-dev-Comfy</title>
+      <link>https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy</link>
+      <guid isPermaLink="false">hf-ideogram-ai/Ideogram-4.6-dev-Comfy</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像到图像</description>
+      <category>ai-image</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>black-forest-labs/flux-3-image-klein-comfy</title>
+      <link>https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy</link>
+      <guid isPermaLink="false">hf-black-forest-labs/flux-3-image-klein-comfy</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像到图像</description>
+      <category>ai-image</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>meta-models/Muse-Glimmer-1.5-30B-NVFP4</title>
+      <link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4</link>
+      <guid isPermaLink="false">hf-meta-models/Muse-Glimmer-1.5-30B-NVFP4</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
     </item>
   </channel>
 </rss>
