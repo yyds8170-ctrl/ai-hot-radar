@@ -5,8 +5,17 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:06:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:26:18 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
+      <link>https://github.com/openai/codex/issues/70477</link>
+      <guid isPermaLink="false">hn-51042083</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐</description>
+      <category>ai-tool</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
       <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
@@ -17,20 +26,29 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Did OpenAI just ban Codex from composing music through code?</title>
-      <link>https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</link>
-      <guid isPermaLink="false">hn-51033607</guid>
+      <title>Silicon Valley Is Debating Whether AI Should Rule Us</title>
+      <link>https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/</link>
+      <guid isPermaLink="false">hn-51041330</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？</description>
-      <category>ai-tool</category>
+      <description>硅谷正在争论人工智能是否应该统治我们</description>
+      <category>ai-other</category>
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Anthropic filed patent applications for 8 of Claude&apos;s 270 biological conjectures</title>
-      <link>https://twitter.com/choblin29/status/2135375741286338975</link>
-      <guid isPermaLink="false">hn-51034514</guid>
+      <title>Meta Has Created a Circular Dead Internet of AI Advertising Hell</title>
+      <link>https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</link>
+      <guid isPermaLink="false">hn-51040212</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Anthropic 为 Claude 270 个生物学猜想中的 8 个提交了专利申请</description>
+      <description>Meta打造了一个循环死寂的AI广告地狱互联网</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?</title>
+      <link>https://news.ycombinator.com/item?id=51039208</link>
+      <guid isPermaLink="false">hn-51039208</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>问 HN：租赁 Apple Studio M5 Ultra 256GB RAM 是最好的 AI 订阅吗？</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -193,6 +211,15 @@
       <guid isPermaLink="false">gh-heygen-com/hyperframes</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>开源 AI 视频编辑器：编辑您自己的素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。编写 HTML，渲染 MP4。作者：HeyGen。</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>D4Vinci/Scrapling</title>
+      <link>https://github.com/D4Vinci/Scrapling</link>
+      <guid isPermaLink="false">gh-D4Vinci/Scrapling</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>🕷️ 最好的网页抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ 并按照此处获取日常提示和技巧：https://x.com/Scrapling_dev</description>
       <category>ai-tool</category>
       <author>GitHub</author>
     </item>
@@ -395,12 +422,12 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
-      <guid isPermaLink="false">hf-mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
+      <title>zai-org/GLM-5.4</title>
+      <link>https://huggingface.co/zai-org/GLM-5.4</link>
+      <guid isPermaLink="false">hf-zai-org/GLM-5.4</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
+      <description>文本生成</description>
+      <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -409,15 +436,6 @@
       <guid isPermaLink="false">hf-unsloth/Muse-Glimmer-1.5-30B-GGUF</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>zai-org/GLM-5.4</title>
-      <link>https://huggingface.co/zai-org/GLM-5.4</link>
-      <guid isPermaLink="false">hf-zai-org/GLM-5.4</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
@@ -436,24 +454,6 @@
       <guid isPermaLink="false">hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>Lightricks/LTX-2.5</title>
-      <link>https://huggingface.co/Lightricks/LTX-2.5</link>
-      <guid isPermaLink="false">hf-Lightricks/LTX-2.5</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到视频</description>
-      <category>ai-video</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>LoyalAI/loyal-6gb</title>
-      <link>https://huggingface.co/LoyalAI/loyal-6gb</link>
-      <guid isPermaLink="false">hf-LoyalAI/loyal-6gb</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本生成</description>
       <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
