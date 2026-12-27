@@ -5,14 +5,41 @@
     <link>https://yyds8170-ctrl.github.io/ai-hot-radar/</link>
     <description>洋洋制作的 AI 项目自动追踪订阅源，每 6 小时自动抓取 Hacker News / GitHub / Hugging Face / arXiv / 中文 AI 媒体 / Reddit 热帖，第一时间发现新模型、新工具、新论文。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:32:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:49:10 GMT</lastBuildDate>
     <generator>ai-hot-radar crawler.mjs</generator>
+    <item>
+      <title>Nvidia&apos;s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="false">hn-51073598</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1%</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>AI debt insurance cost surges to record level</title>
+      <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
+      <guid isPermaLink="false">hn-51077249</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AI债务保险成本飙升至创纪录水平</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
     <item>
       <title>Japan&apos;s word of the year is &apos;gyurareru&apos;, a term for losing your job to AI</title>
       <link>https://www.nippon.com/en/articles/-/58275</link>
       <guid isPermaLink="false">hn-51072023</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作”</description>
+      <category>ai-other</category>
+      <author>Hacker News</author>
+    </item>
+    <item>
+      <title>Dedicated Cryptanalysis Safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="false">hn-51074534</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gemini 的专用密码分析保护措施</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -26,11 +53,11 @@
       <author>Hacker News</author>
     </item>
     <item>
-      <title>Ask HN: How Would AI Smell?</title>
-      <link>https://news.ycombinator.com/item?id=51069669</link>
-      <guid isPermaLink="false">hn-51069669</guid>
+      <title>Things AI won&apos;t do in 2027</title>
+      <link>https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027</link>
+      <guid isPermaLink="false">hn-51077159</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>问 HN：人工智能闻起来怎么样？</description>
+      <description>2027 年人工智能不会做的事情</description>
       <category>ai-other</category>
       <author>Hacker News</author>
     </item>
@@ -116,6 +143,24 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>ripienaar/free-for-dev</title>
+      <link>https://github.com/ripienaar/free-for-dev</link>
+      <guid isPermaLink="false">gh-ripienaar/free-for-dev</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>具有 devops 和 infradev 感兴趣的免费级别的 SaaS、PaaS 和 IaaS 产品列表</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>excalidraw/excalidraw</title>
+      <link>https://github.com/excalidraw/excalidraw</link>
+      <guid isPermaLink="false">gh-excalidraw/excalidraw</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>用于绘制手绘图的虚拟白板</description>
+      <category>ai-other</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>Leonxlnx/taste-skill</title>
       <link>https://github.com/Leonxlnx/taste-skill</link>
       <guid isPermaLink="false">gh-Leonxlnx/taste-skill</guid>
@@ -140,6 +185,15 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>每个座席跨会话的持久上下文 – 捕获座席在会话期间所做的所有操作，使用 AI 对其进行压缩，并将相关上下文注入到未来的会话中。适用于 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode 等</description>
       <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
+      <title>jaywcjlove/awesome-mac</title>
+      <link>https://github.com/jaywcjlove/awesome-mac</link>
+      <guid isPermaLink="false">gh-jaywcjlove/awesome-mac</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description> 本项目致力于收集优质 macOS 软件，并按不同类别进行系统整理，方便查找和使用。</description>
+      <category>ai-other</category>
       <author>GitHub</author>
     </item>
     <item>
@@ -233,6 +287,15 @@
       <author>GitHub</author>
     </item>
     <item>
+      <title>ChromeDevTools/chrome-devtools-mcp</title>
+      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+      <guid isPermaLink="false">gh-ChromeDevTools/chrome-devtools-mcp</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>用于编码代理的 Chrome DevTools</description>
+      <category>ai-tool</category>
+      <author>GitHub</author>
+    </item>
+    <item>
       <title>crewAIInc/crewAI</title>
       <link>https://github.com/crewAIInc/crewAI</link>
       <guid isPermaLink="false">gh-crewAIInc/crewAI</guid>
@@ -251,20 +314,20 @@
       <author>GitHub</author>
     </item>
     <item>
-      <title>meta-models/Muse-Glimmer-1.5-30B</title>
-      <link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link>
-      <guid isPermaLink="false">hf-meta-models/Muse-Glimmer-1.5-30B</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
       <title>zai-org/GLM-5.4</title>
       <link>https://huggingface.co/zai-org/GLM-5.4</link>
       <guid isPermaLink="false">hf-zai-org/GLM-5.4</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>meta-models/Muse-Glimmer-1.5-30B</title>
+      <link>https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</link>
+      <guid isPermaLink="false">hf-meta-models/Muse-Glimmer-1.5-30B</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
@@ -314,11 +377,11 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>unsloth/Muse-Glimmer-1.5-30B-GGUF</title>
-      <link>https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Muse-Glimmer-1.5-30B-GGUF</guid>
+      <title>TelegramMessenger/TinyASR</title>
+      <link>https://huggingface.co/TelegramMessenger/TinyASR</link>
+      <guid isPermaLink="false">hf-TelegramMessenger/TinyASR</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
+      <description>自动语音识别</description>
       <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
@@ -326,15 +389,6 @@
       <title>ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</title>
       <link>https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</link>
       <guid isPermaLink="false">hf-ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>tencent/Hy4.1-flash</title>
-      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
-      <guid isPermaLink="false">hf-tencent/Hy4.1-flash</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
       <category>ai-other</category>
@@ -350,12 +404,21 @@
       <author>Hugging Face</author>
     </item>
     <item>
-      <title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</guid>
+      <title>tencent/Hy4.1-flash</title>
+      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">hf-tencent/Hy4.1-flash</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像-文本-文本</description>
-      <category>ai-model</category>
+      <category>ai-other</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>unsloth/Muse-Glimmer-1.5-30B-GGUF</title>
+      <link>https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF</link>
+      <guid isPermaLink="false">hf-unsloth/Muse-Glimmer-1.5-30B-GGUF</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-other</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -365,6 +428,15 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>图像到视频</description>
       <category>ai-video</category>
+      <author>Hugging Face</author>
+    </item>
+    <item>
+      <title>AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</title>
+      <link>https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</link>
+      <guid isPermaLink="false">hf-AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>图像-文本-文本</description>
+      <category>ai-model</category>
       <author>Hugging Face</author>
     </item>
     <item>
@@ -383,78 +455,6 @@
       <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
       <description>文本生成</description>
       <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>apple/FLiTo</title>
-      <link>https://huggingface.co/apple/FLiTo</link>
-      <guid isPermaLink="false">hf-apple/FLiTo</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像转 3D</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>neuphonic/neutts-mini-1</title>
-      <link>https://huggingface.co/neuphonic/neutts-mini-1</link>
-      <guid isPermaLink="false">hf-neuphonic/neutts-mini-1</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>文本转语音</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>TelegramMessenger/TinyASR</title>
-      <link>https://huggingface.co/TelegramMessenger/TinyASR</link>
-      <guid isPermaLink="false">hf-TelegramMessenger/TinyASR</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>自动语音识别</description>
-      <category>ai-other</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</title>
-      <link>https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</link>
-      <guid isPermaLink="false">hf-AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>unsloth/Qwen4-35B-A3B-GGUF</title>
-      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</link>
-      <guid isPermaLink="false">hf-unsloth/Qwen4-35B-A3B-GGUF</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF</title>
-      <link>https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF</link>
-      <guid isPermaLink="false">hf-ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像-文本-文本</description>
-      <category>ai-model</category>
-      <author>Hugging Face</author>
-    </item>
-    <item>
-      <title>black-forest-labs/flux-3-image-klein-comfy</title>
-      <link>https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy</link>
-      <guid isPermaLink="false">hf-black-forest-labs/flux-3-image-klein-comfy</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>图像到图像</description>
-      <category>ai-image</category>
       <author>Hugging Face</author>
     </item>
   </channel>
